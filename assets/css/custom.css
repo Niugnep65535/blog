@@ -58,9 +58,12 @@ footer * {
     font-size: 0.97em;
 }
 
+/* 我特別討厭 Tailwind，就不能好好寫 CSS 嗎？ */
+
 .hextra-search-trigger,
 .hextra-search-trigger *,
-aside.hextra-sidebar-container {
+aside.hextra-sidebar-container,
+.hextra-scrollbar {
     background-color: var(--ctp-base);
 }
 

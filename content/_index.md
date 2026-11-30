@@ -1,7 +1,7 @@
 <h1 style="margin-top: 4rem;"> 「正因為曾經淋過雨，<br>才會想為他人撐一把傘。」</h1>
 <!-- [SamHacker Blog](https://blog.samhacker.xyz/) -->
 
-<p id="greeting"></p>
+<p id="greeting">記得好好照顧自己喔！</p>
 
 <script>
  const now = new Date().getHours();

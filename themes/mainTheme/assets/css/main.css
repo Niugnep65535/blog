@@ -22,7 +22,7 @@ body {
 main {
   flex: 1;
   width: 100%;
-  max-width: 1100px;
+  max-width: 75ch;
   margin: 0 auto;  /* 水平置中 */
   padding: 0 1.25rem; /* 手機版左右保留 20px 呼吸空間，不會貼死邊框 */
   margin-top: 2rem; /* 預留 header 高度，避免被 header 遮住 */

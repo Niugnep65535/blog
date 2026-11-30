@@ -15,4 +15,7 @@
 	
   {{ .Content }}
   {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
+  {{ if and (eq .Section "blog") (ne .Params.comments false) }}
+    {{ partial "comments.html" . }}
+  {{ end }}
 {{ end }}

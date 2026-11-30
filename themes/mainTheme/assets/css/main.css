@@ -89,3 +89,49 @@ pre {
 pre code {
   white-space: pre; /* 維持原本的空白與換行 */
 }
+
+.code-block-wrapper {
+  margin: 1.5rem 0;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #333;
+  max-width: 100%;
+}
+
+.code-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem 1rem;
+  background-color: #252526;
+  color: #cccccc;
+  font-size: 0.85rem;
+}
+
+.code-lang {
+  text-transform: uppercase;
+  font-family: monospace;
+  font-weight: bold;
+}
+
+.copy-code-btn {
+  background: transparent;
+  border: 1px solid #555;
+  color: #eee;
+  border-radius: 4px;
+  padding: 0.2rem 0.6rem;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.copy-code-btn:hover {
+  background-color: #3a3d41;
+}
+
+/* 消除原本 pre 的外距與圓角，讓它與上方 header 貼合 */
+.code-block-wrapper pre {
+  margin: 0;
+  border-radius: 0;
+  overflow-x: auto;
+  padding: 1rem;
+}

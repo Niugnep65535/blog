@@ -1,0 +1,24 @@
+{{- with resources.Get "js/main.js" }}
+  {{- $opts := dict
+    "minify" (cond hugo.IsDevelopment false true)
+    "sourceMap" (cond hugo.IsDevelopment "linked" "none")
+  }}
+  {{- with . | js.Build $opts }}
+    {{- if hugo.IsDevelopment }}
+      <script src="{{ .RelPermalink }}"></script>
+    {{- else }}
+      {{- with . | fingerprint }}
+        <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous"></script>
+      {{- end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+
+{{ $theme := resources.Get "js/theme.js" }}
+
+{{ if $theme }}
+  {{ $themeJS := $theme | js.Build }}
+  <script src="{{ $themeJS.RelPermalink }}" defer></script>
+{{ else }}
+  {{ errorf "找不到 assets/js/theme.js" }}
+{{ end }}

@@ -1,0 +1,55 @@
+/* 平滑捲動 */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 避免點擊跳轉時標題被頂部導覽列遮住 */
+h2, h3, h4 {
+  scroll-margin-top: 80px; 
+}
+
+/* 目錄外框樣式 */
+.toc-box {
+  background-color: var(--section-bg);
+  border: none;
+  border-radius: 8px;
+  padding: 16px 24px;
+  margin: 24px 0;
+}
+
+.toc-title {
+  font-weight: bold;
+  margin-bottom: 8px;
+  font-size: 1.05rem;
+}
+
+/* Hugo 預設生成的目錄 ID 為 #TableOfContents */
+#TableOfContents ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+#TableOfContents li {
+  margin: 4px 0;
+}
+
+/* 標題旁的 # 按鈕 */
+.heading-anchor {
+  margin-left: 8px;
+  text-decoration: none;
+  color: #adb5bd;
+  opacity: 0;
+  transition: opacity 0.2s ease, color 0.2s ease;
+  font-weight: normal;
+}
+
+/* 滑鼠移過標題時顯示 # */
+h2:hover .heading-anchor,
+h3:hover .heading-anchor,
+h4:hover .heading-anchor {
+  opacity: 1;
+}
+
+.heading-anchor:hover {
+  color: #0066cc;
+}

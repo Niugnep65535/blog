@@ -10,7 +10,7 @@ date: 2026-11-05
 ## 起源
 最初是受到 [Ivon](https://ivonblog.com/) 的啟發，才想到可以自己開個部落格。
 
-這玩意也漸漸的取代了我的各種社群平台，以至於我在八月左右的時候[刪掉了我的 Meta 帳號](https://git.niugnep.idv.tw/niugnep/blog/commit/9f2cf3828ec42b381a2d6310fe614006cd40b00e#diff-682963f36a5333e569e06f7405ee2848a1cab832)（點進去是當時的 commit）
+這玩意也漸漸的取代了我的各種社群平台，以至於我在八月左右的時候[刪掉了我的 Meta 帳號](https://github.com/Niugnep65535/blog/blob/9f2cf3828ec42b381a2d6310fe614006cd40b00e/content/about/use.md#%E5%85%B6%E4%BB%96%E5%85%8D%E8%B2%BB%E6%9C%8D%E5%8B%99)（點進去是當時的 `use.md`）
 
 現在也在這裡過得好好的，連 Bluesky 都吃灰了。
 

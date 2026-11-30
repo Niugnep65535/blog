@@ -3,7 +3,11 @@ baseurl: "https://niugnep.idv.tw/"
 locale: "zh-Hant"
 defaultContentLanguage: "zh-tw"
 title: "Niugnep 的部落格"
+<<<<<<< HEAD
+theme: "mainTheme"
+=======
 theme: "hextra"
+>>>>>>> main
 
 # import hextra as module
 #module:
@@ -55,24 +59,15 @@ menu:
       weight: 8
       
     - name: "原始碼"
-      pageRef: https://niugnep.idv.tw/redir-gitea
+      pageRef: https://github.com/Niugnep65535/blog
       weight: 9
-
-    - name: GitHub
-      url: "https://github.com/Niugnep65535"
-      params:
-        icon: github
-
-    - name: Mail
-      url: "mailto:penguin@niugnep.idv.tw"
-      params:
-        icon: mail
-
-    - name: Search
-      params:
-        type: search
   
 
+pagination:
+  disableAliases: false
+  pagerSize: 10
+  path: blog
+  
 params:
   navbar:
     displayTitle: true
@@ -111,5 +106,15 @@ params:
 hasCJKLanguage: true
 imaging:
   resampleFilter: lanczos
+<<<<<<< HEAD
+  anchor: smart
+  jpeg:
+    quality: 85
+  webp:
+    quality: 85
+  avif:
+    quality: 85
+=======
   quality: 75
   anchor: smart
+>>>>>>> main

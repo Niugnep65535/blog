@@ -8,6 +8,7 @@
   margin: 2rem 0;
   gap: 0.4rem;
   max-width: 100%;
+  flex-wrap: wrap
 }
 
 /* 單個頁碼按鈕 */

@@ -78,3 +78,14 @@ hr {
 	opacity: 0;
 	margin: 10px
 }
+
+pre {
+  max-width: 100%;
+  overflow-x: auto; /* 超出寬度時在區塊內產生橫向捲軸 */
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+pre code {
+  white-space: pre; /* 維持原本的空白與換行 */
+}

@@ -4,6 +4,7 @@
 @import "components/blockquote.css";
 @import "components/anchor.css";
 @import "components/pagination.css";
+@import "components/table.css";
 
 body {
   color: var(--text-color);

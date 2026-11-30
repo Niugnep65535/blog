@@ -29,6 +29,10 @@ main {
    box-sizing: border-box;
 }
 
+main:has(.post-toc) {
+  max-width: 110ch; /* 75ch 文章 + 間距 + 約 30ch 目錄 */
+}
+
 a {
   color: var(--color-primary);
   text-decoration: none;

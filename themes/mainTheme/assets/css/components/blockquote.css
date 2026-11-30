@@ -4,7 +4,7 @@ blockquote {
     padding: 0.9rem 1.25rem;
     border: 1px solid transparent;
     border-radius: 8px;
-    background-color: var(--section-bg);
+    border-left: 4px solid  var(--section-bg);
     color: var(--text-color);
 }
 
@@ -25,25 +25,25 @@ blockquote.alert .alert-title {
 
 /* Important（紫色） */
 blockquote.alert-important {
-    background-color: var(--purple);
+    border-left: 4px solid  var(--purple);
 }
 
 /* Caution（紅色） */
 blockquote.alert-caution {
-    background-color: var(--red);
+    border-left: 4px solid  var(--red);
 }
 
 /* Note（藍色） */
 blockquote.alert-note {
-    background-color: var(--blue);
+    border-left: 4px solid  var(--blue);
 }
 
 /* Tip（綠色） */
 blockquote.alert-tip {
-    background-color: var(--green);
+    border-left: 4px solid  var(--green);
 }
 
 /* Warning（黃色） */
 blockquote.alert-warning {
-    background-color: var(--yellow);
+    border-left: 4px solid  var(--yellow);
 }

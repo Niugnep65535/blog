@@ -101,5 +101,10 @@ params:
 hasCJKLanguage: true
 imaging:
   resampleFilter: lanczos
-  quality: 75
   anchor: smart
+  jpeg:
+    quality: 85
+  webp:
+    quality: 85
+  avif:
+    quality: 85

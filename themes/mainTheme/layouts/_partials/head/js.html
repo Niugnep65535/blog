@@ -13,3 +13,12 @@
     {{- end }}
   {{- end }}
 {{- end }}
+
+{{ $theme := resources.Get "js/theme.js" }}
+
+{{ if $theme }}
+  {{ $themeJS := $theme | js.Build }}
+  <script src="{{ $themeJS.RelPermalink }}" defer></script>
+{{ else }}
+  {{ errorf "找不到 assets/js/theme.js" }}
+{{ end }}

@@ -1,12 +1,73 @@
-:root {
-    --color-primary: #3498db;
-    --chrome-bg: #c0c0c0;
-    --chrome-fg: #000000;
-    --text-color: #222;
-    --secondary-text-color: #a0a0a0;
-    --section-bg: #e7e7e7;
+/* =========================
+   Catppuccin Latte (Default)
+   ========================= */
+:root,
+:root[data-theme="latte"] {
+    --color-primary: #1e66f5;
+    --background-color: #eff1f5;
+    --chrome-bg: #ccd0da;
+    --chrome-fg: #4c4f69;
+    --text-color: #4c4f69;
+    --secondary-text-color: #9ca0b0;
+    --section-bg: #e6e9ef;
 
-    /* Catppuccin 的顏色： */
+    --red: #d20f39;
+    --green: #40a02b;
+    --yellow: #df8e1d;
+    --blue: #1e66f5;
+    --purple: #8839ef;
+}
+
+/* =========================
+   Catppuccin Frappé
+   ========================= */
+:root[data-theme="frappe"] {
+    --color-primary: #8caaee;
+    --background-color: #303446;
+    --chrome-bg: #414559;
+    --chrome-fg: #c6d0f5;
+    --text-color: #c6d0f5;
+    --secondary-text-color: #a5adce;
+    --section-bg: #292c3c;
+
+    --red: #e78284;
+    --green: #a6d189;
+    --yellow: #e5c890;
+    --blue: #8caaee;
+    --purple: #ca9ee6;
+}
+
+/* =========================
+   Catppuccin Macchiato
+   ========================= */
+:root[data-theme="macchiato"] {
+    --color-primary: #8aadf4;
+    --background-color: #24273a;
+    --chrome-bg: #363a4f;
+    --chrome-fg: #cad3f5;
+    --text-color: #cad3f5;
+    --secondary-text-color: #a5adcb;
+    --section-bg: #1e2030;
+
+    --red: #ed8796;
+    --green: #a6da95;
+    --yellow: #eed49f;
+    --blue: #8aadf4;
+    --purple: #c6a0f6;
+}
+
+/* =========================
+   Catppuccin Mocha
+   ========================= */
+:root[data-theme="mocha"] {
+    --color-primary: #89b4fa;
+    --background-color: #1e1e2e;
+    --chrome-bg: #313244;
+    --chrome-fg: #cdd6f4;
+    --text-color: #cdd6f4;
+    --secondary-text-color: #a6adc8;
+    --section-bg: #181825;
+
     --red: #f38ba8;
     --green: #a6e3a1;
     --yellow: #f9e2af;

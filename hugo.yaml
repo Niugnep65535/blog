@@ -3,7 +3,11 @@ baseurl: "https://niugnep.idv.tw/"
 locale: "zh-Hant"
 defaultContentLanguage: "zh-tw"
 title: "Niugnep 的部落格"
+<<<<<<< HEAD
 theme: "mainTheme"
+=======
+theme: "hextra"
+>>>>>>> main
 
 # import hextra as module
 #module:
@@ -57,18 +61,13 @@ menu:
     - name: "原始碼"
       pageRef: https://github.com/Niugnep65535/blog
       weight: 9
-
-    - name: 🔍
-      params:
-        type: search
   
 
 pagination:
   disableAliases: false
   pagerSize: 10
   path: blog
-
-
+  
 params:
   navbar:
     displayTitle: true
@@ -107,6 +106,7 @@ params:
 hasCJKLanguage: true
 imaging:
   resampleFilter: lanczos
+<<<<<<< HEAD
   anchor: smart
   jpeg:
     quality: 85
@@ -114,3 +114,7 @@ imaging:
     quality: 85
   avif:
     quality: 85
+=======
+  quality: 75
+  anchor: smart
+>>>>>>> main

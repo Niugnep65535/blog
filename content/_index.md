@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <h1 style="margin-top: 4rem;"> 「正因為曾經淋過雨，<br>才會想為他人撐一把傘。」</h1>
 <!-- [SamHacker Blog](https://blog.samhacker.xyz/) -->
 

@@ -2,6 +2,8 @@
 @import "components/footer.css";
 @import "components/vars.css";
 @import "components/blockquote.css";
+@import "components/anchor.css";
+@import "components/pagination.css";
 
 body {
   color: var(--text-color);
@@ -22,13 +24,17 @@ main {
   max-width: 75ch; /* 大約 760px，剛好是閱讀最舒服的單行字數 */
   margin: 0 auto;  /* 水平置中 */
   padding: 0 1.25rem; /* 手機版左右保留 20px 呼吸空間，不會貼死邊框 */
-  margin-top: 4rem; /* 預留 header 高度，避免被 header 遮住 */
+  margin-top: 2rem; /* 預留 header 高度，避免被 header 遮住 */
    box-sizing: border-box;
 }
 
 a {
   color: var(--color-primary);
   text-decoration: none;
+}
+
+a:hover {
+  font-weight: bold;
 }
 
 section {
@@ -61,4 +67,9 @@ img {
 
 mark {
     background-color: var(--yellow);
+}
+
+hr {
+	opacity: 0;
+	margin: 10px
 }

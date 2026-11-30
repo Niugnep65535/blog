@@ -1,7 +1,9 @@
 {{ define "main" }}
   <h1>{{ .Title }}</h1>
   {{ .Content }}
-  {{ range .Pages }}
+
+  <!-- 1. 改成 .Paginator.Pages，每頁預設顯示 10 篇（可在 hugo.toml 用 pagerSize 修改） -->
+  {{ range .Paginator.Pages }}
     <section>
       <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
       {{- $cleanSummary := .Summary | replaceRE `(?s)<p[^>]*class="[^"]*alert-title[^"]*"[^>]*>.*?</p>` "" -}}
@@ -13,4 +15,7 @@
       {{- end -}}
     </section>
   {{ end }}
+
+  <!-- 2. 自動產生分頁按鈕（上一頁 / 頁碼 / 下一頁） -->
+  {{ template "_internal/pagination.html" . }}
 {{ end }}

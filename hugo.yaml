@@ -63,6 +63,12 @@ menu:
         type: search
   
 
+pagination:
+  disableAliases: false
+  pagerSize: 10
+  path: blog
+
+
 params:
   navbar:
     displayTitle: true

@@ -1,26 +1,6 @@
-/* 平滑捲動 */
-html {
-  scroll-behavior: smooth;
-}
-
 /* 避免點擊跳轉時標題被頂部導覽列遮住 */
 h2, h3, h4 {
   scroll-margin-top: 80px; 
-}
-
-/* 目錄外框樣式 */
-.toc-box {
-  background-color: var(--section-bg);
-  border: none;
-  border-radius: 8px;
-  padding: 16px 24px;
-  margin: 24px 0;
-}
-
-.toc-title {
-  font-weight: bold;
-  margin-bottom: 8px;
-  font-size: 1.05rem;
 }
 
 /* Hugo 預設生成的目錄 ID 為 #TableOfContents */

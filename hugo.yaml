@@ -3,11 +3,7 @@ baseurl: "https://niugnep.idv.tw/"
 locale: "zh-Hant"
 defaultContentLanguage: "zh-tw"
 title: "Niugnep 的部落格"
-<<<<<<< HEAD
 theme: "mainTheme"
-=======
-theme: "hextra"
->>>>>>> main
 
 # import hextra as module
 #module:
@@ -106,7 +102,6 @@ params:
 hasCJKLanguage: true
 imaging:
   resampleFilter: lanczos
-<<<<<<< HEAD
   anchor: smart
   jpeg:
     quality: 85
@@ -114,7 +109,3 @@ imaging:
     quality: 85
   avif:
     quality: 85
-=======
-  quality: 75
-  anchor: smart
->>>>>>> main

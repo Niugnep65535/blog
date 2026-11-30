@@ -94,7 +94,8 @@ pre code {
   margin: 1.5rem 0;
   border-radius: 8px;
   overflow: hidden;
-  border: 1px solid #333;
+  border: 1px solid var(--chrome-bg);
+  background-color: var(--section-bg);
   max-width: 100%;
 }
 
@@ -102,9 +103,9 @@ pre code {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0.4rem 1rem;
-  background-color: #252526;
-  color: #cccccc;
+  padding: 0.45rem 1rem;
+  background-color: var(--chrome-bg);
+  color: var(--chrome-fg);
   font-size: 0.85rem;
 }
 
@@ -112,26 +113,38 @@ pre code {
   text-transform: uppercase;
   font-family: monospace;
   font-weight: bold;
+  color: var(--text-color);
 }
 
 .copy-code-btn {
-  background: transparent;
-  border: 1px solid #555;
-  color: #eee;
+  background-color: var(--background-color);
+  border: 1px solid var(--secondary-text-color);
+  color: var(--text-color);
   border-radius: 4px;
   padding: 0.2rem 0.6rem;
   cursor: pointer;
   font-size: 0.8rem;
+  transition: all 0.2s ease;
 }
 
 .copy-code-btn:hover {
-  background-color: #3a3d41;
+  border-color: var(--color-primary);
+  color: var(--color-primary);
 }
 
-/* 消除原本 pre 的外距與圓角，讓它與上方 header 貼合 */
+/* 複製成功時切換成綠色提示 */
+.copy-code-btn.is-copied {
+  border-color: var(--green);
+  color: var(--green);
+}
+
+/* 覆蓋 Hugo 預設的 pre 樣式並防止跑版 */
 .code-block-wrapper pre {
   margin: 0;
   border-radius: 0;
+  background-color: var(--section-bg) !important; /* 讓底色跟隨你的變數 */
+  color: var(--text-color);
   overflow-x: auto;
   padding: 1rem;
+  box-sizing: border-box;
 }

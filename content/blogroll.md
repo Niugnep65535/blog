@@ -1,73 +1,41 @@
 ---
 title: 部落捲
-date: 2026-10-15
+date: 2026-11-26
 draft: false
 comments: false
 ---
-這裡是我的部落捲，收錄了一些我喜歡、覺得有趣，或值得認識的部落格。
 
-部落捲（blogroll）是一種部落格文化中的傳統，列出站長推薦的其他網站，讓讀者能透過彼此的連結探索更多有趣的角落。比起演算法推薦，這裡更像是網路上的口耳相傳。
+> Blogroll 是 blog（部落格）加上 roll（名冊）的意思，是早期部落格文化的重要元素；就像朋友會互相推薦私房好店一樣，部落格版主們也會推薦自己喜歡的部落格，幫助整個生態圈的大家一起成長！
+>  
+> － [Wiwi.Blog](https://wiwi.blog)
 
-排名不代表推薦程度，個人評語也純屬個人觀感。
+這裡面也會放一些我覺得有意思的部落格，雖然也會放其它推薦的內容。非繁體中文內容會標示；註解基本由本人撰寫，主觀成分強，看看即可。
 
-- "夜星見 — The Never Ending Dreaming" (https://yoruhosimi.pixnet.net/blog/)
-  
-  - 介紹： 夜星見的創作用部落格＊
-  - 評語： 我媽的吃灰部落格，媽媽一定得放第一個對吧。
+## 個人部落格
+* [夜星見 — The Never Ending Dreaming](https://yoruhosimi.pixnet.net/blog/)：我媽吃灰的部落格 <!-- 等她的新部落格弄好就會刪掉這行 -->
+* [Ivon 的部落格](https://ivonblog.com/)：常常分享心得與教學的部落格（NSFW 內容注意）
+* [豆子 Bean](https://mamegoodbean.pixnet.net/blog/)：本人以前的部落格，僅供挖墳
+* [编程随想的博客](https://program-think.blogspot.com/?m=1)：[淤泥滿身的英雄](https://youtu.be/Hlp8XD0R5qo?si=sCEx2I5YsYwZPGpr&t=86)（`zh_CN`） <!-- 《孤勇者》「誰說淤泥滿身的不算英雄？」 -->
+* [Wiwi 官大為的部落格](https://wiwi.blog/)：自由軟體愛好者、[「鋼琴師」](https://wiwi.blog/blog/pianist-using-linux#%E9%8B%BC%E7%90%B4%E5%B8%AB)
+* [Richard Stallman's Personal Site](https://www.stallman.org/)：Richard Stallman 的個人網站（`en_US`）
+* [A吉胖的部落格](https://fatapple0406.github.io/)：為什麼到哪都能看到腐啊
+* [Leaftechblog](https://blog.新葉喵.com/)：會打 CTF 的老哥（新葉喵.com🤣） 
+* [SamHacker Blog](https://blog.samhacker.xyz/)：一個熱愛 Coding 的高中生的科技部落格
+* [It's 小白不是小白](https://itsxiaobai.codeberg.page/pages)：「小白是那隻狗，不是我」
+* [心是灵的博客](https://blog.xinsl.xin/)：很有意思的對岸老哥（`zh_CN`）
+* [Tommy's blog](https://calke.bearblog.dev/)：國一部落客，SSR 啊
+* [拉米的日誌](https://lami.lemigame.com/zh-TW/journal)：給我把[《拉米：程式與咖啡》](https://store.steampowered.com/app/3196150/%E6%8B%89%E7%B1%B3%E7%A8%8B%E5%BC%8F%E8%88%87%E5%92%96%E5%95%A1/?l=tchinese)的願望清單按爆（？
+* [Pront Lin](https://prontlin.com/)：能遇到同一屆的同學挺意外
+* [資工小廢物 - JN](https://blog.giveanornot.com/)：哇原來是 programming socks
+* [Fangcat_Dev](https://www.091209.xyz/)：B 站 up 主，以影片文字稿為主，應該是不可變系統愛好者（`zh_CN`）
+* [羊毛的可愛小窩](https://yomo-kawaii.idv.tw/)：哇，真的是好可愛的羊毛（？）
+* [NudoBlog 小透明龍女](https://blog.nudoragon.com/)：第一印象只有 MtF 怎麼辦
+* [Ikuka 的第二個家](https://ikuka.blog/)：日文老師，感覺很酷
 
-- "Ivon 的部落格" (https://ivonblog.com/)
-  
-  - 介紹： 分享 GNU/Linux 情報、自由開源軟體、電腦手機資訊、人文思辨的所在＊
-  - 評語： 上學千萬別看，要是他剛發 NSFW 就完了。
-
-- "豆子 Bean" (https://mamegoodbean.pixnet.net/blog/)
-  
-  - 介紹： 豆子在痞客邦的小天地＊
-  - 評語： 我的舊部落格，歡迎盜墓。
-
-- "编程随想的博客" (https://program-think.blogspot.com/?m=1)
-  
-  - 介紹： 中國大陸 IT 行業從業者、部落客作家、異見人士。
-  - 評語： 誰說淤泥滿身的不算英雄？
-
-- "Wiwi 官大為的部落格" (https://wiwi.blog/)
-  
-  - 介紹： Wiwi 官大為發廢文和分享經驗的地方。
-  - 評語： 很少看到用 GrapheneOS 的人了。
-
-- "Richard Stallman's Personal Site" (https://www.stallman.org/)
-  
-  - 介紹： Richard Stallman 的個人網站。
-  - 評語： bro 已經走火入魔了。
-
-- "A吉胖的部落格" (https://fatapple0406.github.io/)
-  
-  - 介紹： 放置各種隨興創作、日常紀錄和人生啟發的地方＊
-  - 評語： 怎麼到哪都有腐。
-
-- "Leaftechblog" (https://www.leaftechblog.cloudns.biz/)
-  
-  - 介紹： Leaf 的科技部落格。
-  - 評語： 挖過 CVE 的大佬。
-
-- "SamHacker Blog" (https://blog.samhacker.xyz/)
-  
-  - 介紹： 一個熱愛 Coding 的高中生的科技部落格。
-  - 評語： 這麼可愛一定是男孩子對吧。
-
-- "It's 小白不是小白" (https://itsxiaobai.codeberg.page/pages)
-  
-  - 介紹： 喜歡開源跟自由軟體，偶爾玩一下混音的高中生。
-  - 評語： 哥們部落格太像 Wiwi 的了吧。
-
-- "心是灵的博客" (https://blog.xinsl.xin/)
-  
-  - 介紹： 發表一些電腦使用技巧與個人觀點的地方。
-  - 評語： 哥們小心點 pwp。
-
-- "Tommy's blog" (https://calke.bearblog.dev/)
-  
-  - 介紹： 一個國中生（國一）創的簡單部落格。＊
-  - 評語： 現在居然也有國一生開部落格，抽到 SSR 了。
-
-＊表示介紹來自該網站的官方說明。
+## 並非部落格
+這裡放的就不是部落格了，甚至不是獨立網站。我會標記平台。
+* [GitHub / @hosimi0420-nya](https://github.com/hosimi0420-nya)：親媽肯定得放第一個對吧
+* [YouTube / 綾小路 Louis](https://www.youtube.com/@louis._.0308)：很厲害的音樂人，[他值得一個獨立網站](https://wiwi.blog/blog/ig-login-wall)
+* [貓咪學園](https://nekogakuen.blogspot.com/)：形式上來講是部落格，但是被當成官網用所以放這。算是一個過氣的遊戲團隊吧
+* [FilterGame](https://www.indiegametw.com/)：放獨立遊戲的平台，上面的遊戲我都沒錢買pwp
+* [字帖生成器](https://hosimi0420-nya.github.io/Let-s-Writing-type3-/)（工具類網站）：媽啊別每次更新都換倉庫啊

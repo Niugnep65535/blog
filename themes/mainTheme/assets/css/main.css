@@ -1,15 +1,54 @@
 @import "components/header.css";
 @import "components/footer.css";
+@import "components/vars.css";
+@import "components/blockquote.css";
 
 body {
-  color: #222;
+  color: var(--text-color);
   font-family: sans-serif;
   line-height: 1.5;
-  margin: 1rem;
-  max-width: 768px;
+  margin: 0;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 讓中間的 main 自動把剩餘空間撐開，把 footer 往下推 */
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 75ch; /* 大約 760px，剛好是閱讀最舒服的單行字數 */
+  margin: 0 auto;  /* 水平置中 */
+  padding: 0 1.25rem; /* 手機版左右保留 20px 呼吸空間，不會貼死邊框 */
+  margin-top: 4rem; /* 預留 header 高度，避免被 header 遮住 */
 }
 
 a {
-  color: #00e;
+  color: var(--color-primary);
   text-decoration: none;
+}
+
+section {
+  border: none; /* Optional visible border */
+  border-radius: 12px;    /* Rounds all four corners */
+  padding: 1rem;          /* Adds padding inside the section */
+  margin-bottom: 1rem;    /* Adds space below each section */
+  background-color: var(--section-bg); /* Optional background color */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+
+th, td {
+  border: 1px solid var(--secondary-text-color);
+  padding: 0.5rem;
+  text-align: left;
+}
+
+th {
+  border-bottom: 2px solid var(--secondary-text-color);
 }

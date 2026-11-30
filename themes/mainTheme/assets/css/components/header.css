@@ -1,4 +1,79 @@
 header {
-  border-bottom: 1px solid #222;
-  margin-bottom: 1rem;
+  display: flex;
+  background-color: var(--chrome-bg);
+  margin: 0 0;
+  padding: 0.5rem;
+  font-size: 1.25rem;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+#logo {
+  font-weight: bold;
+  color: var(--chrome-fg);
+  text-decoration: none;
+}
+nav {
+  margin-left: auto;
+  align-items: center;
+  margin-right: 1rem;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  align-items: center;
+}
+nav ul li {
+  margin-left: 1rem;
+}
+nav ul li a {
+  color: var(--chrome-fg);
+  text-decoration: none;
+}
+
+.menu-toggle {
+    display: none; /* 預設隱藏漢堡鈕 */
+    background: none;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    color: var(--chrome-fg);
+    margin-left: auto;
+    z-index: 1000;
+}
+
+@media (max-width: 770px) {
+    .menu-toggle {
+        display: block; /* 顯示漢堡鈕 */
+        margin-right: 1rem;
+    }
+
+    nav {
+        position: fixed;
+        inset: 0; /* 等同於 top: 0; right: 0; bottom: 0; left: 0; 鋪滿螢幕 */
+        background-color: var(--chrome-bg);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 999;
+        margin-right: 0rem;
+
+        /* 預設隱藏（用 opacity + visibility 可以順便做淡入動畫） */
+        opacity: 0;
+        visibility: hidden;
+    }
+
+    /* 加上 is-open 之後顯示全螢幕選單 */
+    nav.is-open {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    nav ul {
+        flex-direction: column; /* 改成垂直置中排列 */
+        align-items: center;
+        gap: 1.75rem;
+        font-size: 1.25rem;
+    }
 }

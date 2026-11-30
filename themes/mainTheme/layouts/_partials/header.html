@@ -1,2 +1,3 @@
-<h1>{{ site.Title }}</h1>
+<a id="logo" href="{{ site.BaseURL }}">{{ site.Title }}</a>
+<button class="menu-toggle" aria-label="切換選單" aria-expanded="false">☰</button>
 {{ partial "menu.html" (dict "menuID" "main" "page" .) }}

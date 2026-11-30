@@ -4,7 +4,13 @@
   {{ range .Pages }}
     <section>
       <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
-      {{ .Summary }}
+      {{- $cleanSummary := .Summary | replaceRE `(?s)<p[^>]*class="[^"]*alert-title[^"]*"[^>]*>.*?</p>` "" -}}
+      {{- range first 1 (findRE `(?s)<p[^>]*>.*?</p>` $cleanSummary) -}}
+        {{- $firstLine := . | replaceRE `(?s)^<p[^>]*>(.*?)</p>$` "$1" | replaceRE `(?s)<br\s*/?>.*$` "" -}}
+        {{- with $firstLine -}}
+          <p>{{ . | safeHTML }}</p>
+        {{- end -}}
+      {{- end -}}
     </section>
   {{ end }}
 {{ end }}

@@ -1,0 +1,49 @@
+/* === 一般引用區塊 === */
+blockquote {
+    margin: 1.5rem 0;
+    padding: 0.9rem 1.25rem;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background-color: var(--section-bg);
+    color: var(--text-color);
+}
+
+blockquote > :first-child {
+    margin-top: 0;
+}
+
+blockquote > :last-child {
+    margin-bottom: 0;
+}
+
+/* === GitHub 風格提示框（[!IMPORTANT]、[!CAUTION] 等） === */
+blockquote.alert .alert-title {
+    font-weight: 700;
+    margin-bottom: 0.35rem;
+    color: var(--text-color);
+}
+
+/* Important（紫色） */
+blockquote.alert-important {
+    background-color: var(--purple);
+}
+
+/* Caution（紅色） */
+blockquote.alert-caution {
+    background-color: var(--red);
+}
+
+/* Note（藍色） */
+blockquote.alert-note {
+    background-color: var(--blue);
+}
+
+/* Tip（綠色） */
+blockquote.alert-tip {
+    background-color: var(--green);
+}
+
+/* Warning（黃色） */
+blockquote.alert-warning {
+    background-color: var(--yellow);
+}

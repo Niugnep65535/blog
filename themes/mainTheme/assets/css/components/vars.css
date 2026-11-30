@@ -1,0 +1,15 @@
+:root {
+    --color-primary: #3498db;
+    --chrome-bg: #c0c0c0;
+    --chrome-fg: #000000;
+    --text-color: #222;
+    --secondary-text-color: #a0a0a0;
+    --section-bg: #e7e7e7;
+
+    /* Catppuccin 的顏色： */
+    --red: #f38ba8;
+    --green: #a6e3a1;
+    --yellow: #f9e2af;
+    --blue: #89b4fa;
+    --purple: #cba6f7;
+}

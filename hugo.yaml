@@ -55,20 +55,10 @@ menu:
       weight: 8
       
     - name: "原始碼"
-      pageRef: https://niugnep.idv.tw/redir-gitea
+      pageRef: https://github.com/Niugnep65535/blog
       weight: 9
 
-    - name: GitHub
-      url: "https://github.com/Niugnep65535"
-      params:
-        icon: github
-
-    - name: Mail
-      url: "mailto:penguin@niugnep.idv.tw"
-      params:
-        icon: mail
-
-    - name: Search
+    - name: 🔍
       params:
         type: search
   

@@ -11,3 +11,18 @@ document.addEventListener('DOMContentLoaded', () => {
         // 選單打開時鎖住背景頁面捲動   
     });
 });
+
+document.querySelectorAll('.copy-code-btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const wrapper = btn.closest('.code-block-wrapper');
+    const code = wrapper.querySelector('code').innerText;
+
+    navigator.clipboard.writeText(code).then(() => {
+      const originalText = btn.innerText;
+      btn.innerText = '已複製！';
+      setTimeout(() => {
+        btn.innerText = originalText;
+      }, 2000);
+    });
+  });
+});

@@ -1,7 +1,7 @@
 ---
 title: 「所以你才會被排擠」 feat. BlogBlogParty 12
 date: 2026-11-25
-tags: ["BlogBlog 同樂會", "人際", "日常"]
+tags: ["校園生活", "個人隨筆", "BlogBlog 同樂會"]
 ---
 <!-- 劇透：本篇為大型公審現場，但是沒有本名 -->
 

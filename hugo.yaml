@@ -26,38 +26,29 @@ menu:
       pageRef: /blog
       weight: 1
 
-  #  - name: "分類"
-  #    pageRef: /categories
-  #    weight: 2
-
-  #  - name: "標籤"
-  #    pageRef: /tags
-  #    weight: 3
+    - name: "歸檔"
+      pageRef: /archives
+      weight: 2
 
     - name: "部落捲"
       pageRef: /blogroll
-      weight: 4
+      weight: 3
 
     - name: "關於"
       pageRef: /about
-      weight: 5
+      weight: 4
 
     - name: "愛用"
       pageRef: /use
-      weight: 6
+      weight: 5
 
     - name: "近況"
       pageRef: /now
-      weight: 7
-      
-    - name: "紀錄點"
+      weight: 6
+
+    - name: "存檔點"
       pageRef: /checkpoint
-      weight: 8
-      
-    - name: "原始碼"
-      pageRef: https://github.com/Niugnep65535/blog
-      weight: 9
-  
+      weight: 7
 
 pagination:
   disableAliases: false

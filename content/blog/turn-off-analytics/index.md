@@ -2,7 +2,7 @@
 title: Cloudflare太超過了
 date: 2026-08-28
 draft: false
-tags: ["Blog 與獨立網站", "站務", "隱私與資安"]
+tags: ["網站", "隱私"]
 ---
 才發現Cloudflare Pages預設會追蹤使用者。
 

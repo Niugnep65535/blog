@@ -1,8 +1,8 @@
 ---
 title: 反正我現在用Debian
 date: 2026-08-16
+tags: ["Linux"]
 draft: false
-tags: ["Linux 與自由軟體", "日常"]
 ---
 你們知道什麼是啪啪打臉嗎？
 

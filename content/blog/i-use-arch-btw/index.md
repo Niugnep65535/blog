@@ -1,8 +1,8 @@
 ---
 title: I use Arch, btw.
 date: 2026-06-29
+tags: ["Linux", "桌面環境"]
 draft: false
-tags: ["Linux 與自由軟體", "軟體"]
 ---
 不知不覺間，我也用了兩個月半的Arch Linux了。  
 那剛好，我段考終於是考完了，就來寫一下使用心得吧。

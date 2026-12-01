@@ -1,8 +1,8 @@
 ---
 title: 手機壞囉
 date: 2026-07-21
+tags: ["Android", "生活"]
 draft: false
-tags: ["手機", "3C", "日常"]
 ---
 是的，正如標題所示，我手機壞了。
 

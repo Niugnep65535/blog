@@ -1,8 +1,8 @@
 ---
 title: 自製的Linux梗圖分享
 date: 2026-05-24
+tags: ["Linux", "網路文化"]
 draft: false
-tags: ["Linux 與自由軟體", "創作", "影視動漫"]
 ---
 接下來這些可能會有點離譜，
 大家坐穩了！

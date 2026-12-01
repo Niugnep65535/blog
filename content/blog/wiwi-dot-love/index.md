@@ -1,7 +1,7 @@
 ---
 title: wiwi.love
 date: 2026-11-23
-tags: ["Blog 與獨立網站", "金錢"]
+tags: ["網站", "網路文化"]
 ---
 看到本文就代表 Wiwi 的[網域囤積症](https://wiwi.blog/blog/get-your-own-domain/#新年新門牌)又犯了。
 

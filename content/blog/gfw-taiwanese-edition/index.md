@@ -1,8 +1,8 @@
 ---
 title: 完了，政府開始做更爛的事情了
 date: 2026-06-28
+tags: ["網路文化"]
 draft: false
-tags: ["隱私與資安", "想法"]
 ---
 
  > [!CAUTION] 

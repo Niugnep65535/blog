@@ -1,0 +1,10 @@
+
+{{- /* 把生日改成你自己的 YYYY-MM-DD，或從 hugo.toml 讀取 */ -}}
+{{- $birth := time.AsTime ("2012-02-25") -}}
+{{- $age := sub now.Year $birth.Year -}}
+
+{{- if or (lt (int now.Month) (int $birth.Month)) (and (eq (int now.Month) (int $birth.Month)) (lt now.Day $birth.Day)) -}}
+  {{- $age = sub $age 1 -}}
+{{- end -}}
+
+{{- $age -}}

@@ -1,7 +1,8 @@
 {{ define "main" }}
+{{ with site.GetPage "blog" }}
 <article class="archive-page">
   <h1>{{ .Title }}</h1>
-  <p>目前共有 {{ len site.RegularPages }} 篇文章</p>
+  <p>目前共有 {{ len .RegularPages }} 篇文章</p>
 
   {{- with site.Taxonomies.tags -}}
   <ul class="post-tags">
@@ -16,13 +17,13 @@
   {{- end -}}
 
   <div id="archive-links">
-    {{ range site.RegularPages.GroupByDate "2006" }}
+    {{ range .RegularPages.GroupByDate "2006" }}
       <a class="archive-link" href="#{{ .Key }}">{{ .Key }}</a>
     {{ end }}
   </div>
 
   {{/* 取得所有一般文章，並依年份分組 */}}
-  {{ range site.RegularPages.GroupByDate "2006" }}
+  {{ range .RegularPages.GroupByDate "2006" }}
   <h2 id="{{ .Key }}">{{ .Key }} <small>({{ len .Pages }})</small></h2>
   
   <ul class="archive-list">
@@ -37,4 +38,5 @@
   </ul>
   {{ end }}
 </article>
+{{ end }}
 {{ end }}

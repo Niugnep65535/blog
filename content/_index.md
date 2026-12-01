@@ -1,7 +1,6 @@
-<h1 style="margin-top: 4rem;"> 「正因為曾經淋過雨，<br>才會想為他人撐一把傘。」</h1>
-<!-- [SamHacker Blog](https://blog.samhacker.xyz/) -->
+<h1 style="margin-top: 4rem;"> 「人生路上難免迷茫<br>盡力做好自己就好。」</h1>
 
-<p id="greeting">記得好好照顧自己喔！</p>
+<p id="greeting">記得好好照顧自己喔！</p> <!-- 這句是當 Noscript 用的 XD -->
 
 <script>
  const now = new Date().getHours();

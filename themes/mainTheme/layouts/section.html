@@ -1,10 +1,23 @@
 {{ define "main" }}
   <h1>{{ .Title }}</h1>
   {{ .Content }}
-  {{ range .Pages }}
+  {{ range first 10 .RegularPages.ByDate.Reverse }}
     <section>
       <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">
+        {{ .Date.Format "2006-01-02" }}
+      </time>
+      
+      {{- with .GetTerms "tags" -}}
+      <ul class="post-tags">
+        {{- range . -}}
+          <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+        {{- end -}}
+      </ul>
+      {{- end -}}
+      <hr>
       {{ .Content }}
     </section>
   {{ end }}
+  <a href="/archives" class="more-link" style="display: block; text-align: right;">文章存檔</a>
 {{ end }}

@@ -22,11 +22,11 @@ markup:
 
 menu:
   main:
-    - name: "所有文章"
+    - name: "文章串"
       pageRef: /blog
       weight: 1
 
-    - name: "歸檔"
+    - name: "存檔"
       pageRef: /archives
       weight: 2
 

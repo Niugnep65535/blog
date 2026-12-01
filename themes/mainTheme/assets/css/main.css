@@ -218,3 +218,29 @@ section code {
   background-color: var(--chrome-bg);
   border-radius: 4px;
 }
+
+.post-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+.post-nav a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+a.post-nav-prev {
+  text-align: left;
+  display: block;
+}
+a.post-nav-prev::before {
+  content: "← ";
+}
+a.post-nav-next {
+  text-align: right;
+  display: block;
+  margin-left: auto;
+}
+a.post-nav-next::after {
+  content: " →";
+}

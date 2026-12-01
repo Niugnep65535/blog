@@ -23,32 +23,36 @@ markup:
 menu:
   main:
     - name: "文章串"
-      pageRef: /blog
+      url: /blog
       weight: 1
 
     - name: "存檔"
-      pageRef: /archives
+      url: /archives
       weight: 2
 
     - name: "部落捲"
-      pageRef: /blogroll
+      url: /blogroll
       weight: 3
 
     - name: "關於"
-      pageRef: /about
+      url: /about
       weight: 4
 
     - name: "愛用"
-      pageRef: /use
+      url: /use
       weight: 5
 
     - name: "近況"
-      pageRef: /now
+      url: /now
       weight: 6
 
     - name: "存檔點"
-      pageRef: /checkpoint
+      url: /checkpoint
       weight: 7
+
+    - name: "烘培雞 ↗"
+      url: https://hub.niugnep.idv.tw/
+      weight: 8
 
 pagination:
   disableAliases: false

@@ -5,13 +5,17 @@
 </head>
 <body>
   <header>
-    {{ partial "header.html" . }}
+    <div id="header">
+      {{ partial "header.html" . }}
+    </div>
   </header>
   <main>
     {{ block "main" . }}{{ end }}
   </main>
   <footer>
-    {{ partial "footer.html" . }}
+    <div id="footer">
+      {{ partial "footer.html" . }}
+    </div>
   </footer>
   {{ partial "search.html" (dict "menuID" "main" "page" .) }}
 </body>

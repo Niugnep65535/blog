@@ -1,9 +1,16 @@
 header {
+  align-items: center;
+  background-color: var(--chrome-bg);
+  display: flex;
+  justify-content: center;
+}
+#header {
   display: flex;
   background-color: var(--chrome-bg);
   margin: 0 0;
   font-size: 1rem;
   width: 100%;
+  max-width: 110ch;
 }
 #logo {
   font-weight: bold;
@@ -13,20 +20,20 @@ header {
   padding: 1rem;
   margin-right: auto;
 }
-header nav {
+#header nav {
   align-items: center;
   padding: 1rem;
 }
-header nav ul {
+#header nav ul {
   list-style: none;
   display: flex;
   margin: 0;
   align-items: center;
 }
-header nav ul li {
+#header nav ul li {
   margin-left: 1rem;
 }
-header nav ul li a {
+#header nav ul li a {
   color: var(--chrome-fg);
   text-decoration: none;
 }
@@ -54,7 +61,7 @@ button {
         margin-right: 2rem;
     }
 
-    header nav {
+    #header nav {
         position: fixed;
         inset: 0; /* 等同於 top: 0; right: 0; bottom: 0; left: 0; 鋪滿螢幕 */
         background-color: var(--chrome-bg);
@@ -69,17 +76,17 @@ button {
     }
 
     /* 加上 is-open 之後顯示全螢幕選單 */
-    header nav.is-open {
+    #header nav.is-open {
         opacity: 1;
         visibility: visible;
     }
 
-    header nav ul {
+    #header nav ul {
         flex-direction: column; /* 改成垂直置中排列 */
         gap: 1.75rem;
         font-size: 1.25rem;	
     }
-	header nav ul li {
+	#header nav ul li {
 		margin-right: auto;
 	}
 }

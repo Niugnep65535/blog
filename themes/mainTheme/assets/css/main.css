@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Huninn&display=swap');
+
 @import "components/header.css";
 @import "components/footer.css";
 @import "components/vars.css";
@@ -5,6 +7,8 @@
 @import "components/anchor.css";
 @import "components/pagination.css";
 @import "components/table.css";
+@import "components/archives.css";
+@import "components/search.css";
 
 body {
   color: var(--text-color);
@@ -16,6 +20,7 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  font-family: var(--font-family);
 }
 
 /* 讓中間的 main 自動把剩餘空間撐開，把 footer 往下推 */
@@ -26,7 +31,8 @@ main {
   margin: 0 auto;  /* 水平置中 */
   padding: 0 1.25rem; /* 手機版左右保留 20px 呼吸空間，不會貼死邊框 */
   margin-top: 2rem; /* 預留 header 高度，避免被 header 遮住 */
-   box-sizing: border-box;
+  box-sizing: border-box;
+  margin-bottom: 2rem; /* 預留 footer 高度，避免被 footer 遮住 */
 }
 
 main:has(.post-toc) {
@@ -40,6 +46,11 @@ a {
 
 a:hover {
   font-weight: bold;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
 }
 
 section {
@@ -75,8 +86,19 @@ mark {
 }
 
 hr {
-	opacity: 0;
-	margin: 10px
+  border: none;
+  margin: 2.5rem 0;
+  text-align: center;
+  overflow: visible;
+}
+
+hr::after {
+  content: "✧ ✧ ✧"; /* 也可以換成 "* * *" 或 "★ ★ ★" */
+  display: inline-block;
+  font-size: 1rem;
+  letter-spacing: 0.75rem; /* 控制星星之間的間距 */
+  padding-left: 0.75rem;   /* 抵消最後一顆星星右邊多出的間距，確保視覺置中 */
+  color: var(--secondary-text-color);
 }
 
 pre {
@@ -88,6 +110,17 @@ pre {
 
 pre code {
   white-space: pre; /* 維持原本的空白與換行 */
+}
+
+code {
+  font-family: var(--code-font-family);
+  background-color: var(--section-bg);
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+}
+
+section code {
+  background-color: var(--background-color);
 }
 
 .code-block-wrapper {
@@ -147,4 +180,42 @@ pre code {
   overflow-x: auto;
   padding: 1rem;
   box-sizing: border-box;
+}
+
+* {
+  /* Firefox */
+  scrollbar-width: thin;
+  scrollbar-color: var(--secondary-text-color) transparent;
+}
+
+/* Chrome / Edge / Safari */
+*::-webkit-scrollbar {
+    width: 6px;
+}
+
+*::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+    background: var(--chrome-bg);
+    border-radius: 10px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+    background: var(--secondary-text-color);
+}
+.post-tags {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0;
+  display: flex;
+  flex-wrap: wrap;
+}
+.post-tags li {
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+  padding: 0.2rem 0.5rem;
+  background-color: var(--chrome-bg);
+  border-radius: 4px;
 }

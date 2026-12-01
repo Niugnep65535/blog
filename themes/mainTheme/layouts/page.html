@@ -3,9 +3,19 @@
     <!-- 左側（窄螢幕時在下方）：文章主體與留言板 -->
     <article class="post-content">
       <h1>{{ .Title }}</h1>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">
+        {{ .Date.Format "2006-01-02" }}
+      </time>
+      
+      {{- with .GetTerms "tags" -}}
+      <ul class="post-tags">
+        {{- range . -}}
+          <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+        {{- end -}}
+      </ul>
+      <hr>
+      {{- end -}}
       {{ .Content }}
-
-      {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
 
       {{ if and (eq .Section "blog") (ne .Params.comments false) }}
         {{ partial "comments.html" . }}

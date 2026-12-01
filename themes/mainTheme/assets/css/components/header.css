@@ -11,9 +11,9 @@ header {
   text-decoration: none;
   z-index: 1001;
   padding: 1rem;
+  margin-right: auto;
 }
 header nav {
-  margin-left: auto;
   align-items: center;
   padding: 1rem;
 }
@@ -33,12 +33,18 @@ header nav ul li a {
 
 .menu-toggle {
     display: none; /* 預設隱藏漢堡鈕 */
+    font-size: 1rem;
+    width: 2rem;
+}
+.search {
+    margin-right: 1rem;
+    font-size: 1.65rem;
+}
+button {
     background: none;
     border: none;
-    font-size: 1rem;
     cursor: pointer;
     color: var(--chrome-fg);
-    margin-left: auto;
     z-index: 1000;
 }
 

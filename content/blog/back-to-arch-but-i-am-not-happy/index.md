@@ -2,6 +2,7 @@
 title: 跳回Arch，但是我很幹
 date: 2026-09-02
 draft: false
+tags: ["Linux 與自由軟體", "日常"]
 ---
 忙碌了一天之後我居然又跳到了Arch。
 

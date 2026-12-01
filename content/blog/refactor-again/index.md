@@ -2,6 +2,7 @@
 title: 又又又重構
 date: 2026-08-26
 draft: false
+tags: ["我做的東西", "Blog 與獨立網站", "站務"]
 ---
 [上次](/blog/codeberg-is-better-than-github)剛推薦Codeberg，就被背刺了。
 

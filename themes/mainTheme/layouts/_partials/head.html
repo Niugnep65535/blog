@@ -1,6 +1,49 @@
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width">
-<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ printf "%s | %s" .Title site.Title }}{{ end }}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+{{- $pageTitle := cond .IsHome site.Title (printf "%s | %s" .Title site.Title) -}}
+<title>{{ $pageTitle }}</title>
+
+<!-- 頁面描述：優先抓文章 description -> 自動摘要 -> 網站預設簡介 -->
+{{- $description := "" -}}
+{{- if .Description -}}
+  {{- $description = .Description -}}
+{{- else if .IsPage -}}
+  {{- $description = .Summary | plainify | chomp -}}
+{{- else if site.Params.description -}}
+  {{- $description = site.Params.description -}}
+{{- end -}}
+{{- with $description -}}
+  <meta name="description" content="{{ . }}">
+{{- end -}}
+
+<!-- 標準網址 (Canonical URL) -->
+<link rel="canonical" href="{{ .Permalink }}">
+
+<!-- Open Graph (LINE / Discord / FB 預覽卡片) -->
+<meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
+{{- with $description -}}
+  <meta property="og:description" content="{{ . }}">
+{{- end -}}
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+
+{{- $images := .Params.images | default site.Params.images -}}
+{{- with index $images 0 -}}
+  <meta property="og:image" content="{{ . | absURL }}">
+{{- end -}}
+
+<!-- Twitter / X 預覽卡片 -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
+{{- with $description -}}
+  <meta name="twitter:description" content="{{ . }}">
+{{- end -}}
+{{- with index $images 0 -}}
+  <meta name="twitter:image" content="{{ . | absURL }}">
+{{- end -}}
+
 <!-- 傳統網頁頁籤圖示 -->
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -13,5 +56,6 @@
 <!-- Android / Chrome 桌面捷徑與高解析度圖示 -->
 <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png">
+
 {{ partialCached "head/css.html" . }}
 {{ partialCached "head/js.html" . }}

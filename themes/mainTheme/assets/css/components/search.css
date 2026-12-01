@@ -1,0 +1,68 @@
+.search-box {
+  display: block;
+  position: fixed;
+  z-index: 1003; /* Ensure it appears above the backdrop */
+  pointer-events: none;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--section-bg);
+  padding: 1rem;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 600px;
+  height: 50%;
+  transition: 0.3s;
+  overflow-y: auto; /* Allow scrolling if content exceeds height */
+  opacity: 0;
+}
+.search-modal {
+    display: block; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--background-color); /* Semi-transparent backdrop */
+    opacity: 0;
+    z-index: 1002; /* Ensure it appears above other content */
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+.search-modal.is-open {
+    opacity: 0.9;
+    z-index: 1002; /* Ensure it appears above other content */
+    pointer-events: auto; /* Allow interactions when open */
+}
+.search-box.is-open {
+    opacity: 1;
+    z-index: 1003; /* Ensure it appears above the backdrop */
+    pointer-events: auto;
+    top: 50%;
+}
+#search-input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid var(--secondary-text-color);
+  background-color: var(--section-bg);
+  color: var(--text-color);
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+#search-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+#search-results:has(li) {
+  display: block;
+}
+#search-results {
+  display: none; /* Hide when there are no results */
+  list-style: none;
+  padding: 0.25rem;
+  margin-top: 0.5rem;
+  overflow-y: scroll; /* Scroll if too many results */
+  border: 1px solid var(--secondary-text-color);
+  border-radius: 4px;
+  max-height: 70%; /* Limit the height of the results */
+}

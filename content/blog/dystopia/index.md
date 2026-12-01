@@ -1,6 +1,7 @@
 ---
 title: 反烏托邦是反烏托邦對立面
 date: 2026-11-19
+tags: ["想法", "AI"]
 ---
 Wiwi 說過[兩](https://wiwi.blog/blog/google-ai-search-sucks)[次](https://wiwi.blog/blog/tchaikovsky-nicechord) Google AI 模式，然後我今天也來嘲笑了
 

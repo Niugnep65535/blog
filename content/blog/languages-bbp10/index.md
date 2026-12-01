@@ -2,6 +2,7 @@
 title: 靠腰 feat. BlogBlogParty 10
 date: 2026-10-07
 draft: false
+tags: ["BlogBlog 同樂會", "語言與排版"]
 ---
  > [!TIP]
  > 此為鄙人的 Blog Blog Party 第十期投稿文章－－由 AngeCI 負責的主題「[語言的習得、傳承語推廣](https://angeci.github.io/blog/zh/blogblog-party-languages/)」。如果你有部落格，也邀請你來投稿。

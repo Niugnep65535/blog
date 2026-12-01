@@ -76,14 +76,6 @@ params:
   editURL:
     enable: true
     base: "https://github.com/Niugnep65535/blog/blob/main/content"
-
-  # Search
-  search:
-    enable: true
-    type: flexsearch
-    flexsearch:
-      # index page by: content | summary | heading | title
-      index: content
       
   favicon:
     png: /img/favicon.png
@@ -109,3 +101,9 @@ imaging:
     quality: 85
   avif:
     quality: 85
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON

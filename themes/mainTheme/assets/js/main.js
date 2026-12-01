@@ -12,6 +12,144 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
+
+document.addEventListener('DOMContentLoaded', () => {
+    const searchBtn = document.querySelector('.search');
+    const searchModal = document.querySelector('.search-modal');
+    const searchBox = document.querySelector('.search-box');
+
+    if (!searchBtn || !searchModal || !searchBox) return;
+
+    const searchInput = searchBox.querySelector('#search-input');
+    const resultsContainer = searchBox.querySelector('#search-results');
+
+    let searchIndexPromise = null;
+
+    // 載入搜尋索引（Promise 快取）
+    async function loadSearchIndex() {
+        if (!searchIndexPromise) {
+            searchIndexPromise = fetch('/index.json')
+                .then(res => {
+                    if (!res.ok) {
+                        throw new Error(`HTTP ${res.status}`);
+                    }
+                    return res.json();
+                })
+                .catch(error => {
+                    searchIndexPromise = null;
+                    throw error;
+                });
+        }
+
+        return searchIndexPromise;
+    }
+
+    // 關閉搜尋視窗
+    function closeModal() {
+        searchModal.classList.remove('is-open');
+        searchBtn.setAttribute('aria-expanded', 'false');
+        searchModal.setAttribute('aria-hidden', 'true');
+        searchBox.classList.remove('is-open');
+    }
+
+    // 開啟 / 關閉搜尋視窗
+    searchBtn.addEventListener('click', async () => {
+        const isOpen = searchModal.classList.toggle('is-open');
+
+        searchBtn.setAttribute('aria-expanded', String(isOpen));
+        searchModal.setAttribute('aria-hidden', String(!isOpen));
+        searchBox.classList.toggle('is-open', isOpen);
+
+        if (!isOpen) return;
+
+        searchInput?.focus();
+
+        try {
+            await loadSearchIndex();
+        } catch (error) {
+            console.error('搜尋索引載入失敗：', error);
+        }
+    });
+
+    // 點擊外部關閉
+    document.addEventListener('click', e => {
+        if (!searchModal.classList.contains('is-open')) return;
+
+        if (
+            searchModal.contains(e.target) &&
+            !searchBtn.contains(e.target)
+        ) {
+            closeModal();
+        }
+    });
+
+    // ESC 關閉
+    document.addEventListener('keydown', e => {
+        if (
+            e.key === 'Escape' &&
+            searchModal.classList.contains('is-open')
+        ) {
+            closeModal();
+        }
+    });
+
+    // 搜尋邏輯
+    if (searchInput && resultsContainer) {
+        searchInput.addEventListener('input', async e => {
+            const query = e.target.value.trim().toLowerCase();
+
+            resultsContainer.replaceChildren();
+
+            if (!query) return;
+
+            let searchIndex;
+
+            try {
+                searchIndex = await loadSearchIndex();
+            } catch {
+                resultsContainer.textContent = '搜尋索引載入失敗';
+                return;
+            }
+
+            const matches = searchIndex.filter(page => {
+                const title = String(page.title || '').toLowerCase();
+                const content = String(page.content || '').toLowerCase();
+
+                const tags = Array.isArray(page.tags)
+                    ? page.tags
+                    : [];
+
+                return (
+                    title.includes(query) ||
+                    content.includes(query) ||
+                    tags.some(tag =>
+                        String(tag).toLowerCase().includes(query)
+                    )
+                );
+            });
+
+            if (matches.length === 0) {
+                const li = document.createElement('li');
+                li.textContent = '找不到相關文章';
+                resultsContainer.appendChild(li);
+                return;
+            }
+
+            matches.forEach(page => {
+                const li = document.createElement('li');
+                const a = document.createElement('a');
+
+                a.href = page.permalink || '#';
+                a.textContent = page.title || '未命名文章';
+
+                li.appendChild(a);
+                resultsContainer.appendChild(li);
+            });
+        });
+    }
+});
+
+
 document.querySelectorAll('.copy-code-btn').forEach((btn) => {
   btn.addEventListener('click', () => {
     const wrapper = btn.closest('.code-block-wrapper');

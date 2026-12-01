@@ -16,6 +16,9 @@
     --yellow: #df8e1d;
     --blue: #1e66f5;
     --purple: #8839ef;
+
+    --code-font-family: "Fira Code", "JetBrains Mono", "Source Code Pro", "Consolas", "Monaco", monospace;
+    --font-family: "Huninn" ,"Noto Sans TC", "Microsoft JhengHei", sans-serif;
 }
 
 /* =========================

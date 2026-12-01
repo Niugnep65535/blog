@@ -1,0 +1,40 @@
+{{ define "main" }}
+<article class="archive-page">
+  <h1>{{ .Title }}</h1>
+  <p>目前共有 {{ len site.RegularPages }} 篇文章</p>
+
+  {{- with site.Taxonomies.tags -}}
+  <ul class="post-tags">
+    {{- range .ByCount -}}
+      <li>
+        <a href="{{ .Page.RelPermalink }}">
+          {{ .Page.Title }} <span>({{ .Count }})</span>
+        </a>
+      </li>
+    {{- end -}}
+  </ul>
+  {{- end -}}
+
+  <div id="archive-links">
+    {{ range site.RegularPages.GroupByDate "2006" }}
+      <a class="archive-link" href="#{{ .Key }}">{{ .Key }}</a>
+    {{ end }}
+  </div>
+
+  {{/* 取得所有一般文章，並依年份分組 */}}
+  {{ range site.RegularPages.GroupByDate "2006" }}
+  <h2 id="{{ .Key }}">{{ .Key }} <small>({{ len .Pages }})</small></h2>
+  
+  <ul class="archive-list">
+    {{ range .Pages }}
+    <li>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">
+        {{ .Date.Format "2006-01-02" }}
+      </time>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    </li>
+    {{ end }}
+  </ul>
+  {{ end }}
+</article>
+{{ end }}

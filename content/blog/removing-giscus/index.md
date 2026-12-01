@@ -3,6 +3,7 @@ title: 本網站即將移除Giscus
 date: 2026-08-21
 draft: false
 comments: false
+tags: ["Blog 與獨立網站", "站務", "隱私與資安"]
 ---
 
 > [!CAUTION]

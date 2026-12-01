@@ -2,6 +2,7 @@
 title: 真假技術宅
 date: 2026-07-13
 draft: false
+tags: ["科技自主", "手機", "Apple"]
 ---
 我之前看到Wiwi官大為寫的[《假宅男 vs 真宅男》](https://wiwi.blog/blog/fake-vs-real-tech-nerd/)，其實挺有意思的，所以我就拿它來水一篇文章。  
  > 我覺得他的定義不對，應該是真/假技術宅。因為宅男也分很多種，除了宅技術的，也有宅太空宅軍事宅汽車的嘛。  

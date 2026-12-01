@@ -2,6 +2,7 @@
 title: 我媽的Linux Mint使用記
 date: 2026-07-29
 draft: false
+tags: ["Linux 與自由軟體", "工作與教學"]
 ---
 昨天我讓我媽試用了一下Linux Mint，我現在不認為它是對新手*最*好的發行版了  
 （拿親媽當白老鼠，真是個「大孝子」）

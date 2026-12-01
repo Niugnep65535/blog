@@ -1,4 +1,4 @@
-<h1 style="margin-top: 4rem;"> 「人生路上難免迷茫<br>盡力做好自己就好。」</h1>
+<h1 style="margin-top: 4rem;"> 「人生路上難免迷茫，<br>盡力做好自己就好。」</h1>
 
 <p id="greeting">記得好好照顧自己喔！</p> <!-- 這句是當 Noscript 用的 XD -->
 

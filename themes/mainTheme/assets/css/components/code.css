@@ -1,0 +1,78 @@
+pre {
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-x: auto;
+  padding: 1rem;
+}
+
+pre code {
+  white-space: pre;
+}
+
+code {
+  border-radius: 4px;
+  background-color: var(--section-bg);
+  padding: 0.2rem 0.4rem;
+  font-family: var(--code-font-family);
+}
+
+section code {
+  background-color: var(--background-color);
+}
+
+.code-block-wrapper {
+  max-width: 100%;
+  margin: 1.5rem 0;
+  overflow: hidden;
+  border: 1px solid var(--chrome-bg);
+  border-radius: 8px;
+  background-color: var(--section-bg);
+}
+
+.code-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--chrome-bg);
+  padding: 0.45rem 1rem;
+  color: var(--chrome-fg);
+  font-size: 0.85rem;
+}
+
+.code-lang {
+  color: var(--text-color);
+  font-family: var(--code-font-family);
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.copy-code-btn {
+  border: 1px solid var(--secondary-text-color);
+  border-radius: 4px;
+  background-color: var(--background-color);
+  padding: 0.2rem 0.6rem;
+  color: var(--text-color);
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: all 0.2s ease;
+}
+
+.copy-code-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.copy-code-btn.is-copied {
+  border-color: var(--green);
+  color: var(--green);
+}
+
+.code-block-wrapper pre {
+  box-sizing: border-box;
+  margin: 0;
+  overflow-x: auto;
+  border-radius: 0;
+  background-color: var(--section-bg) !important;
+  padding: 1rem;
+  color: var(--text-color);
+}

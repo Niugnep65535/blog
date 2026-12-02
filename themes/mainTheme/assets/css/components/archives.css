@@ -1,15 +1,17 @@
 .archive-list {
-  list-style: none;
-  padding: 0;
   margin: 0;
+  padding: 0;
+  list-style: none;
   font-family: var(--code-font-family);
 }
+
 .archive-link {
   align-items: center;
   margin-bottom: 0.5rem;
 }
+
 #archive-links {
+  margin-bottom: 1rem;
   overflow-x: auto;
   white-space: nowrap;
-  margin-bottom: 1rem;
 }

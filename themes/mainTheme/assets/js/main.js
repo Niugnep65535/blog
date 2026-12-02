@@ -9,6 +9,16 @@ document.addEventListener('DOMContentLoaded', () => {
         toggleBtn.setAttribute('aria-expanded', isOpen);
         toggleBtn.textContent = isOpen ? '✕' : '☰';
         // 選單打開時鎖住背景頁面捲動   
+
+        document.querySelectorAll(".menu-opt").forEach((el, i) => {
+            el.classList.remove("fadein-right", "fadeout-right");
+
+            // 強制瀏覽器重新計算動畫
+            void el.offsetWidth;
+
+            el.classList.add(isOpen ? "fadein-right" : "fadeout-right");
+            el.style.animationDelay = `${i * 0.05}s`;
+        });
     });
 });
 
@@ -163,4 +173,26 @@ document.querySelectorAll('.copy-code-btn').forEach((btn) => {
       }, 2000);
     });
   });
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+    const items = document.querySelectorAll(
+        ".post-article, .article-content > *"
+    );
+
+    items.forEach((el, i) => {
+        el.classList.add("float-up");
+        el.style.animationDelay = `${i * 0.12}s`;
+    });
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+    const items = document.querySelectorAll(
+        ".post-tags > *"
+    );
+
+    items.forEach((el, i) => {
+        el.classList.add("float-up");
+        el.style.animationDelay = `${i * 0.02}s`;
+    });
 });

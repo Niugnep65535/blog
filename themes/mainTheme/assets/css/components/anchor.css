@@ -1,23 +1,15 @@
 /* 避免點擊跳轉時標題被頂部導覽列遮住 */
-h2, h3, h4 {
-  scroll-margin-top: 80px; 
-}
-
-/* Hugo 預設生成的目錄 ID 為 #TableOfContents */
-#TableOfContents ul {
-  margin: 0;
-  padding-left: 20px;
-}
-
-#TableOfContents li {
-  margin: 4px 0;
+h2,
+h3,
+h4 {
+  scroll-margin-top: 80px;
 }
 
 /* 標題旁的 # 按鈕 */
 .heading-anchor {
   margin-left: 8px;
   text-decoration: none;
-  color: #adb5bd;
+  color: var(--secondary-text-color);
   opacity: 0;
   transition: opacity 0.2s ease, color 0.2s ease;
   font-weight: normal;
@@ -31,5 +23,5 @@ h4:hover .heading-anchor {
 }
 
 .heading-anchor:hover {
-  color: #0066cc;
+  color: var(--color-primary);
 }

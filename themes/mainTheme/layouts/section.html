@@ -1,8 +1,9 @@
 {{ define "main" }}
-  <h1>{{ .Title }}</h1>
+<article id="flow-content">
+  <h1 class="float-up">{{ .Title }}</h1>
   {{ .Content }}
   {{ range first 10 .RegularPages.ByDate.Reverse }}
-    <section>
+    <section class="float-up">
       <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
       <time datetime="{{ .Date.Format "2006-01-02" }}">
         {{ .Date.Format "2006-01-02" }}
@@ -20,4 +21,5 @@
     </section>
   {{ end }}
   <a href="/archives" class="more-link" style="display: block; text-align: right;">文章存檔</a>
+</article>
 {{ end }}

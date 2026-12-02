@@ -1,0 +1,27 @@
+{{ define "main" }}
+<article class="archive-page float-up">
+  <h1>{{ .Title }}</h1>
+
+  <div id="archive-links">
+    {{ range .RegularPages.GroupByDate "2006" }}
+      <a class="archive-link" href="#{{ .Key }}">{{ .Key }}</a>
+    {{ end }}
+  </div>
+
+  {{/* 取得所有一般文章，並依年份分組 */}}
+  {{ range .RegularPages.GroupByDate "2006" }}
+  <h2 id="{{ .Key }}">{{ .Key }} <small>({{ len .Pages }})</small></h2>
+  
+  <ul class="archive-list">
+    {{ range .Pages }}
+    <li>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">
+        {{ .Date.Format "2006-01-02" }}
+      </time>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    </li>
+    {{ end }}
+  </ul>
+  {{ end }}
+</article>
+{{ end }}

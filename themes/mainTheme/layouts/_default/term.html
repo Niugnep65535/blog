@@ -1,6 +1,6 @@
 {{ define "main" }}
   <div class="post-layout">
-    <article class="post-content">
+    <article class="post-content" style="min-width: 0;">
       <h1>{{ .Title }}</h1>
       <ul class="post-tags">
         {{ range .GetTerms "tags" }}

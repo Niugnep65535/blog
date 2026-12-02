@@ -1,5 +1,7 @@
 {{ define "main" }}
-  {{ .Content }}
-  {{ range site.RegularPages }}
-  {{ end }}
+  <article id="flow-content">
+    {{ .Content }}
+    {{ range site.RegularPages }}
+    {{ end }}
+  </article>
 {{ end }}

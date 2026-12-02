@@ -1,11 +1,13 @@
 {{ define "main" }}
-  <div class="post-layout">
+  <div class="post-layout" style="max-width: 110ch;">
     <!-- 左側（窄螢幕時在下方）：文章主體與留言板 -->
-    <article class="post-content">
+    <article class="post-article" style="min-width: 0; max-width: 75ch; margin: 0 auto;">
       <h1>{{ .Title }}</h1>
-      <time datetime="{{ .Date.Format "2006-01-02" }}">
-        {{ .Date.Format "2006-01-02" }}
-      </time>
+      <p>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">
+          {{ .Date.Format "2006-01-02" }}
+        </time>
+      </p>
       
       {{- with .GetTerms "tags" -}}
       <ul class="post-tags">
@@ -15,7 +17,9 @@
       </ul>
       <hr>
       {{- end -}}
-      {{ .Content }}
+      <div class="article-content">
+        {{ .Content }}
+      </div>
 
       <!-- 上一篇 / 下一篇 -->
       {{ $prev := .PrevInSection }}
@@ -44,7 +48,7 @@
 
     <!-- 右側（窄螢幕時在上方）：文章目錄（有目錄才渲染） -->
     {{ if .TableOfContents }}
-      <aside class="post-toc">
+      <aside class="post-toc float-up">
         <details open>
           <summary>目錄</summary>
           {{ .TableOfContents }}

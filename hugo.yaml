@@ -2,7 +2,7 @@
 baseurl: "https://niugnep.idv.tw/"
 locale: "zh-Hant"
 defaultContentLanguage: "zh-tw"
-title: "Niugnep 的部落格"
+title: "Niugnep 的小窩"
 theme: "mainTheme"
 
 # import hextra as module

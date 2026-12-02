@@ -7,7 +7,7 @@
 
 .float-down {
     opacity: 0;
-    transform: translateY(40px);
+    transform: translateY(-40px);
 
     animation: floatDown 0.5s ease-out forwards;
 }
@@ -22,6 +22,19 @@
     opacity: 1;
     transform: translateX(0);
     animation: fadeOutRight 0.7s ease-in forwards;
+}
+
+.delaying-contianer *:nth-child(1) { animation-delay: 0s; }
+.delaying-contianer *:nth-child(2) { animation-delay: 0.15s; }
+.delaying-contianer *:nth-child(3) { animation-delay: 0.3s; }
+.delaying-contianer *:nth-child(4) { animation-delay: 0.45s; }
+.delaying-contianer *:nth-child(5) { animation-delay: 0.6s; }
+
+.no-border-table {
+    border: none;
+}
+.no-border-table * {
+    border: none;
 }
 
 @keyframes fadeInRight {
@@ -61,7 +74,7 @@
 @keyframes floatDown {
     from {
         opacity: 0;
-        transform: translateY(40px);
+        transform: translateY(-40px);
     }
 
     to {

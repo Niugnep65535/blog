@@ -60,6 +60,7 @@ th {
 
 img {
   max-width: 100%;
+  border-radius: 10px;
 }
 
 mark {
@@ -103,3 +104,33 @@ hr::after {
 *::-webkit-scrollbar-thumb:hover {
   background: var(--secondary-text-color);
 }
+
+progress {
+    height: 3px;
+    /* 1. 清除瀏覽器預設外觀 */
+    -webkit-appearance: none;
+    appearance: none;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: var(--ctp-base); /* Firefox 的底槽顏色寫在這裡 */
+  }
+
+  /* 2. Chrome / Edge / Safari 的「底槽」 */
+  progress::-webkit-progress-bar {
+    background-color: var(--ctp-base);
+    border-radius: 10px;
+  }
+
+  /* 3. Chrome / Edge / Safari 的「進度條本體」 */
+  progress::-webkit-progress-value {
+    background: var(--ctp-blue);
+    border-radius: 10px;
+    transition: width 0.3s ease;
+  }
+
+  /* 4. Firefox 的「進度條本體」 */
+  progress::-moz-progress-bar {
+    background: var(--ctp-blue);
+    border-radius: 10px;
+  }

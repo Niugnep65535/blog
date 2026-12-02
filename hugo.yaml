@@ -50,10 +50,6 @@ menu:
       url: /checkpoint
       weight: 7
 
-    - name: "烘培雞 ↗"
-      url: https://hub.niugnep.idv.tw/
-      weight: 8
-
 pagination:
   disableAliases: false
   pagerSize: 10

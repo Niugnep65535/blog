@@ -1,3 +1,22 @@
+.noscript-tag {
+    font-size: 1rem;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+
+    background-color:
+        color-mix(in srgb, var(--ctp-text) 15%, transparent);
+
+    color: var(--ctp-text);
+
+
+    border-color:
+        color-mix(in srgb, var(--ctp-text) 40%, transparent);
+
+    cursor: help;
+
+    margin-top: 10rem;
+    margin-bottom: auto;
+}
 
 #home-banner {
     width: 100%;
@@ -16,18 +35,17 @@
     flex-direction: column;
 }
 
-.home-set-top {
-    margin-top: auto !important;
-    margin-bottom: 0 !important;
+#home-slogan {
+    margin: auto 0 0 5rem;
+    gap: 0;
+}
+#home-slogan h1 {
+    margin: 0;
+    font-size: 3rem;
 }
 
 #home-skills * {
     text-align: center;
-}
-
-#home-banner h1 {
-    margin: 0 0 0 5rem;
-    font-size: 3rem;
 }
 
 #home-greeting {

@@ -175,24 +175,30 @@ document.querySelectorAll('.copy-code-btn').forEach((btn) => {
   });
 });
 
-document.addEventListener("DOMContentLoaded", () => {
-    const items = document.querySelectorAll(
-        ".post-article, .article-content > *"
-    );
+if ('IntersectionObserver' in window) {
+    document.documentElement.classList.add('has-reveal');
+}
 
-    items.forEach((el, i) => {
-        el.classList.add("float-up");
-        el.style.animationDelay = `${i * 0.12}s`;
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.post-article, .article-content > *, .post-tags > *')
+        .forEach(el => el.classList.add('float-up'));
+
+    const items = document.querySelectorAll('.float-up, .float-down');
+    if (!('IntersectionObserver' in window)) {
+        items.forEach(el => el.classList.add('is-visible'));
+        return;
+    }
+
+    const observer = new IntersectionObserver((entries, currentObserver) => {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('is-visible');
+            currentObserver.unobserve(entry.target);
+        });
+    }, {
+        threshold: 0.05,
+        rootMargin: '0px 0px -40px 0px'
     });
-});
 
-document.addEventListener("DOMContentLoaded", () => {
-    const items = document.querySelectorAll(
-        ".post-tags > *"
-    );
-
-    items.forEach((el, i) => {
-        el.classList.add("float-up");
-        el.style.animationDelay = `${i * 0.02}s`;
-    });
+    items.forEach(el => observer.observe(el));
 });

@@ -1,8 +1,8 @@
 {{ define "main" }}
 <div id="home-banner">
     <h1 class="float-down home-set-top">「人生路上難免迷茫，</h1>
-    <h1 class="float-down" style="animation-delay: 0.2s">盡力做好自己就好。」</h1>
-    <p id="home-greeting" class="float-down" style="animation-delay: 0.4s">記得好好照顧自己喔！</p>
+    <h1 class="float-down">盡力做好自己就好。」</h1>
+    <p id="home-greeting" class="float-down">記得好好照顧自己喔！</p>
 </div>
 
 <script>
@@ -16,7 +16,7 @@
    "辛苦了，早點休息吧！"
 </script>
 
-<div class="float-up" style="animation-delay: 0.6s" id="home-content-contianer">
+<div class="float-up" id="home-content-contianer">
   <a href="mailto:penguin@niugnep.idv.tw"><i class="nf nf-md-email" title="Email"></i></a>
   <a href="https://youtube.com/@StupidestJack"><i class="nf nf-fa-youtube" title="YouTube"></i></a>
   <a href="https://bsky.app/profile/niugnep.idv.tw"><i class="nf nf-fae-butterfly" title="Bluesky"></i></a>
@@ -25,11 +25,11 @@
   <a href="/index.xml"><i class="nf nf-fa-rss_square" title="RSS"></i></a>
 </div>
 
-<hr class="float-up" style="animation-delay: 0.8s">
+<hr class="float-up">
 
-<h2 style="text-align: center; animation-delay: 1s;" class="float-up">我是誰？</h2>
+<h2 style="text-align: center;" class="float-up">我是誰？</h2>
 <div class="bento-grid">
-  <div style="animation-delay: 1.2s; grid-column: span 4;" class="float-up bento-card">
+  <div style="grid-column: span 4;" class="float-up bento-card">
     <h3>自我介紹</h3>
     <p>
       各位好，這裡是 Niugnep。<br>
@@ -38,11 +38,11 @@
       <a href="/about">關於我的更多內容 ↗</a>      
     </p>
   </div>
-  <div style="animation-delay: 1.4s; grid-column: span 2;" class="float-up bento-card">
+  <div style="grid-column: span 2;" class="float-up bento-card">
     <h3>學校</h3>
     <img src="/img/filtered.jpg" />
   </div>
-  <div style="animation-delay: 1.6s; grid-column: span 3;" class="float-up bento-card">
+  <div style="grid-column: span 3;" class="float-up bento-card">
     <h3>能力列表</h3>
     <div id="home-skills" class="skills-grid">
       <!-- 第一排：HTML CSS JS jQuery Git -->
@@ -67,7 +67,7 @@
       <i class="skill-item nf nf-dev-python" title="Python"></i>
     </div>  
   </div>
-  <div style="animation-delay: 1.8s; grid-column: span 3" class="float-up bento-card">
+  <div style="grid-column: span 3" class="float-up bento-card">
     <h3>最近喜歡的音樂</h3>
     <div class="music-preview" style="text-align: center; gap: 0; display: flex; margin: 0 auto">
       <img src="/do_not_reboot.jpg" width="40%"/>
@@ -80,12 +80,11 @@
     </div>
   </div>
 </div>
-<h2 style="text-align: center; animation-delay: 2s;" class="float-up">全新文章</h2>
+<h2 style="text-align: center;" class="float-up">全新文章</h2>
 <div class="posts-flex">
-  {{ range $index, $page := first 5 (where .Site.RegularPages "Section" "blog") }}
+  {{ range $page := first 5 (where .Site.RegularPages "Section" "blog") }}
     <a href="{{ $page.RelPermalink }}" 
-        class="bento-card post-card float-up" 
-        style="animation-delay: {{ add 2.2 ( mul $index 0.2 ) }}s;">
+        class="bento-card post-card float-up">
       <time datetime="{{ $page.Date.Format "2006-01-02" }}">{{ $page.Date.Format "2006-01-02" }}</time>
       <h3>{{ $page.Title }}</h3>
       <p>{{ $page.Summary | plainify | truncate 60 }}</p>
@@ -93,10 +92,10 @@
   {{ end }}
 </div>
 
-<h2 style="text-align: center; animation-delay: 3.2s;" class="float-up">專案</h2>
+<h2 style="text-align: center;" class="float-up">專案</h2>
 <div class="project-grid">
   <!-- 1. mirai-cursors -->
-  <article class="bento-card project-card float-up" style="animation-delay: 3.4s;">
+  <article class="bento-card project-card float-up">
     <h3>mirai-cursors</h3>
     <p>米拉的滑鼠游標 for Linux</p>
     <div class="project-tags">
@@ -114,7 +113,7 @@
   </article>
 
   <!-- 2. apk3027 -->
-  <article class="bento-card project-card float-up" style="animation-delay: 3.6s;">
+  <article class="bento-card project-card float-up">
     <h3>apk3027</h3>
     <p>嘲諷 Google 在 2027 的 APK</p>
     <div class="project-tags">
@@ -129,7 +128,7 @@
   </article>
 
   <!-- 3. PWA Maker -->
-  <article class="bento-card project-card float-up" style="animation-delay: 3.8s;">
+  <article class="bento-card project-card float-up">
     <h3>PWA Maker</h3>
     <p>製造 PWA 捷徑的工具</p>
     <div class="project-tags">
@@ -145,7 +144,7 @@
   </article>
 
   <!-- 4. NightlyTree -->
-  <article class="bento-card project-card float-up" style="animation-delay: 4s;">
+  <article class="bento-card project-card float-up">
     <h3>NightlyTree</h3>
     <p>適用於 Windows 2000+ 的抗藍光小程式（已停更）</p>
     <div class="project-tags">
@@ -161,31 +160,31 @@
   </article>
 </div>
 
-<h2 style="text-align: center; animation-delay: 4s;" class="float-up">成就</h2>
+<h2 style="text-align: center;" class="float-up">成就</h2>
 <div class="achi-grid">
-  <div style="animation-delay: 4.2s;" class="float-up achi-card">
+  <div class="float-up achi-card">
     <h3>第 56 屆全國技能競賽決賽青少年組商務軟體設計第三名</h3>
     <time>2026</time>
   </div>
-  <div style="animation-delay: 4.4s;" class="float-up achi-card">
+  <div class="float-up achi-card">
     <h3>第 56 屆全國技能競賽區域技能競賽北區青少年組商務軟體設計第三名</h3>
     <time>2026</time>
   </div>
-  <div style="animation-delay: 4.6s;" class="float-up achi-card">
+  <div class="float-up achi-card">
     <h3>通過 ITS JavaScript 證照</h3>
     <time>2025</time>
   </div>
-  <div style="animation-delay: 4.8s;" class="float-up achi-card">
+  <div class="float-up achi-card">
     <h3>通過 ITS Python 證照</h3>
     <time>2024</time>
   </div>
-  <div style="animation-delay: 5s;" class="float-up achi-card">
+  <div class="float-up achi-card">
     <h3>中華民國合氣道推廣訓練協進會會內四級</h3>
     <span>非資訊相關</span> <time>2026</time> 
   </div>
 </div>
 
-<p style="animation-delay: 5.2s; text-align: center;" class="float-up"><del>別告訴糸紗奈姊姊我抄她的</del></p>
+<p style="text-align: center;" class="float-up"><del>別告訴糸紗奈姊姊我抄她的</del></p>
 
 {{ end }}
 

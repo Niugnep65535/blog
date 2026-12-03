@@ -1,15 +1,25 @@
-.float-up {
-    opacity: 0;
-    transform: translateY(40px);
-
-    animation: floatUp 0.5s ease-out forwards;
+.float-up,
+.float-down {
+    opacity: 1;
+    transform: none;
 }
 
-.float-down {
+.has-reveal .float-up:not(.is-visible) {
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+.has-reveal .float-down:not(.is-visible) {
     opacity: 0;
     transform: translateY(-40px);
+}
 
-    animation: floatDown 0.5s ease-out forwards;
+.has-reveal .float-up.is-visible {
+    animation: floatUp 0.5s ease-out both;
+}
+
+.has-reveal .float-down.is-visible {
+    animation: floatDown 0.5s ease-out both;
 }
 
 .fadein-right {
@@ -23,12 +33,6 @@
     transform: translateX(0);
     animation: fadeOutRight 0.7s ease-in forwards;
 }
-
-.delaying-contianer *:nth-child(1) { animation-delay: 0s; }
-.delaying-contianer *:nth-child(2) { animation-delay: 0.15s; }
-.delaying-contianer *:nth-child(3) { animation-delay: 0.3s; }
-.delaying-contianer *:nth-child(4) { animation-delay: 0.45s; }
-.delaying-contianer *:nth-child(5) { animation-delay: 0.6s; }
 
 .no-border-table {
     border: none;
@@ -80,5 +84,14 @@
     to {
         opacity: 1;
         transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .has-reveal .float-up,
+    .has-reveal .float-down {
+        opacity: 1;
+        transform: none;
+        animation: none;
     }
 }

@@ -37,6 +37,8 @@ comments: false
 
 喜歡程式跟自由軟體，但是不喜歡學校資訊課[^1]；喜歡獨立遊戲，對 AAA 大作不屑一顧。
 
+此外還是個音樂重度依賴戶，曾經用 [ArchiveTune](https://github.com/rukamori/ArchiveTune) 聽出 <span class="rainbow">1337</span> 分鐘的成績。
+
 我目前主要是以開源理念為主，而非自由軟體理念。此事我會在 2026 年度回顧提到。
 
 

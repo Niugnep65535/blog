@@ -1,6 +1,7 @@
 ---
 title: 本網站即將移除Giscus
 date: 2026-08-21
+tags: ["部落格", "隱私"]
 draft: false
 comments: false
 ---

@@ -1,79 +1,104 @@
 header {
   display: flex;
+  align-items: center;
+  justify-content: center;
   background-color: var(--chrome-bg);
-  margin: 0 0;
-  font-size: 1rem;
-  width: 100%;
 }
-#logo {
-  font-weight: bold;
-  color: var(--chrome-fg);
-  text-decoration: none;
-  z-index: 1001;
-  padding: 1rem;
-}
-header nav {
-  margin-left: auto;
-  align-items: center;
-  padding: 1rem;
-}
-header nav ul {
-  list-style: none;
+
+#header {
   display: flex;
+  width: 100%;
+  max-width: 110ch;
   margin: 0;
-  align-items: center;
+  background-color: var(--chrome-bg);
+  font-size: 1rem;
 }
-header nav ul li {
+
+#logo {
+  z-index: 1001;
+  margin-right: auto;
+  padding: 1rem;
+  color: var(--chrome-fg);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+#header nav {
+  align-items: center;
+  padding: 1rem;
+}
+
+#header nav ul {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  list-style: none;
+}
+
+#header nav li {
   margin-left: 1rem;
 }
-header nav ul li a {
+
+#header nav a {
   color: var(--chrome-fg);
   text-decoration: none;
 }
 
 .menu-toggle {
-    display: none; /* 預設隱藏漢堡鈕 */
-    background: none;
-    border: none;
-    font-size: 1rem;
-    cursor: pointer;
-    color: var(--chrome-fg);
-    margin-left: auto;
-    z-index: 1000;
+  display: none;
+  width: 2rem;
+  font-size: 1rem;
+}
+
+.search {
+  margin-right: 1rem;
+  font-size: 1.65rem;
+}
+
+button {
+  z-index: 1000;
+  border: none;
+  background: none;
+  color: var(--chrome-fg);
+  cursor: pointer;
 }
 
 @media (max-width: 770px) {
-    .menu-toggle {
-        display: block; /* 顯示漢堡鈕 */
-        margin-right: 2rem;
-    }
+  .menu-toggle {
+    display: block;
+    margin-right: 2rem;
+  }
 
-    header nav {
-        position: fixed;
-        inset: 0; /* 等同於 top: 0; right: 0; bottom: 0; left: 0; 鋪滿螢幕 */
-        background-color: var(--chrome-bg);
-        display: flex;
-		justify-content: flex-start;
-        z-index: 999;
-        margin-right: auto;
+  #header nav {
+    position: fixed;
+    z-index: 999;
+    display: flex;
+    inset: 0;
+    margin-right: auto;
+    background-color: var(--chrome-bg);
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+  }
 
-        /* 預設隱藏（用 opacity + visibility 可以順便做淡入動畫） */
-        opacity: 0;
-        visibility: hidden;
-    }
+  #header nav.is-open {
+    opacity: 1;
+    pointer-events: auto;
+  }
 
-    /* 加上 is-open 之後顯示全螢幕選單 */
-    header nav.is-open {
-        opacity: 1;
-        visibility: visible;
-    }
+  #header nav ul {
+    flex-direction: column;
+    gap: 1.75rem;
+    font-size: 1.25rem;
+  }
 
-    header nav ul {
-        flex-direction: column; /* 改成垂直置中排列 */
-        gap: 1.75rem;
-        font-size: 1.25rem;	
-    }
-	header nav ul li {
-		margin-right: auto;
-	}
+  #header nav li {
+    margin-right: auto;
+  }
+
+  #header nav li:nth-child(1) { animation-delay: 0s; }
+  #header nav li:nth-child(2) { animation-delay: 0.15s; }
+  #header nav li:nth-child(3) { animation-delay: 0.3s; }
+  #header nav li:nth-child(4) { animation-delay: 0.45s; }
+  #header nav li:nth-child(5) { animation-delay: 0.6s; }
 }

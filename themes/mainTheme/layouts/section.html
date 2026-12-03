@@ -1,21 +1,25 @@
 {{ define "main" }}
-  <h1>{{ .Title }}</h1>
+<article id="flow-content">
+  <h1 class="float-up">{{ .Title }}</h1>
   {{ .Content }}
-
-  <!-- 1. 改成 .Paginator.Pages，每頁預設顯示 10 篇（可在 hugo.toml 用 pagerSize 修改） -->
-  {{ range .Paginator.Pages }}
-    <section>
+  {{ range first 10 .RegularPages.ByDate.Reverse }}
+    <section class="float-up">
       <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
-      {{- $cleanSummary := .Summary | replaceRE `(?s)<p[^>]*class="[^"]*alert-title[^"]*"[^>]*>.*?</p>` "" -}}
-      {{- range first 1 (findRE `(?s)<p[^>]*>.*?</p>` $cleanSummary) -}}
-        {{- $firstLine := . | replaceRE `(?s)^<p[^>]*>(.*?)</p>$` "$1" | replaceRE `(?s)<br\s*/?>.*$` "" -}}
-        {{- with $firstLine -}}
-          <p>{{ . | safeHTML }}</p>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">
+        {{ .Date.Format "2006-01-02" }}
+      </time>
+      
+      {{- with .GetTerms "tags" -}}
+      <ul class="post-tags">
+        {{- range . -}}
+          <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
         {{- end -}}
+      </ul>
       {{- end -}}
+      <hr>
+      {{ .Content }}
     </section>
   {{ end }}
-
-  <!-- 2. 自動產生分頁按鈕（上一頁 / 頁碼 / 下一頁） -->
-  {{ template "_internal/pagination.html" . }}
+  <a href="/archives" class="more-link" style="display: block; text-align: right;">文章存檔</a>
+</article>
 {{ end }}

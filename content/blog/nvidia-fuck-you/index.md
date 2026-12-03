@@ -1,6 +1,7 @@
 ---
 title: NVIDIA, fuck you!
 date: 2026-08-02
+tags: ["Linux"]
 draft: false
 ---
 

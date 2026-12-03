@@ -1,6 +1,7 @@
 ---
 title: Foot獨占的假tty環境
 date: 2026-09-04
+tags: ["Linux", "桌面環境"]
 draft: false
 ---
 tty好是好，但是沒有中文。

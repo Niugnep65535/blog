@@ -1,6 +1,7 @@
 ---
 title: 自己的網域？
 date: 2026-09-17
+tags: ["網站", "部落格"]
 draft: false
 ---
 反正我就是分心，[不想唸書](/blog/i-hate-capfjhss)，無聊滑Wiwi的文章就滑到[這個](https://wiwi.blog/blog/get-your-own-domain/)。

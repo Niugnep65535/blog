@@ -1,18 +1,59 @@
 {{ define "main" }}
-  <h1>{{ .Title }}</h1>
+  <div class="post-layout" style="max-width: 110ch;">
+    <!-- 左側（窄螢幕時在下方）：文章主體與留言板 -->
+    <article class="post-article" style="min-width: 0; max-width: 75ch; margin: 0 auto;">
+      <h1>{{ .Title }}</h1>
+      <p>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">
+          {{ .Date.Format "2006-01-02" }}
+        </time>
+      </p>
+      
+      {{- with .GetTerms "tags" -}}
+      <ul class="post-tags">
+        {{- range . -}}
+          <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+        {{- end -}}
+      </ul>
+      <hr>
+      {{- end -}}
+      <div class="article-content">
+        {{ .Content }}
+      </div>
 
-  {{ $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" }}
-  {{ $dateHuman := .Date | time.Format ":date_long" }}
-  <time datetime="{{ $dateMachine }}">{{ $dateHuman }}</time>
+      <!-- 上一篇 / 下一篇 -->
+      {{ $prev := .PrevInSection }}
+      {{ $next := .NextInSection }}
+      {{ if or $prev $next }}
+        <nav class="post-nav">
+          {{ if $prev }}
+            <a class="post-nav-prev" href="{{ $prev.RelPermalink }}">
+              <span>上一篇</span>
+              <strong>{{ $prev.Title }}</strong>
+            </a>
+          {{ end }}
+          {{ if $next }}
+            <a class="post-nav-next" href="{{ $next.RelPermalink }}">
+              <span>下一篇</span>
+              <strong>{{ $next.Title }}</strong>
+            </a>
+          {{ end }}
+        </nav>
+      {{ end }}
 
-  <!-- 只有當文章內確實有標題時，才顯示目錄區塊 -->
-  {{ if and (gt .WordCount 0) (ne .TableOfContents "<nav id=\"TableOfContents\"></nav>") }}
-  <aside class="toc-box">
-    <div class="toc-title">文章目錄</div>
-    {{ .TableOfContents }}
-  </aside>
-  {{ end }}
-	
-  {{ .Content }}
-  {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
+      {{ if and (eq .Section "blog") (ne .Params.comments false) }}
+        {{ partial "comments.html" . }}
+      {{ end }}
+    </article>
+
+    <!-- 右側（窄螢幕時在上方）：文章目錄（有目錄才渲染） -->
+    {{ if .TableOfContents }}
+      <aside class="post-toc float-up">
+        <details open>
+          <summary>目錄</summary>
+          {{ .TableOfContents }}
+        </details>
+      </aside>
+    {{ end }}
+  </div>
 {{ end }}

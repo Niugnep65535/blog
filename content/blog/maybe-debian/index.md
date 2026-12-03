@@ -1,6 +1,7 @@
 ---
 title: 或許，Debian？
 date: 2026-08-14
+tags: ["Linux"]
 draft: false
 ---
 不得不說，我真的是個很容易受別人左右的傢伙。

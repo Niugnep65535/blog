@@ -1,0 +1,221 @@
+{{ define "main" }}
+<div id="home-banner">
+    <h1 class="float-down home-set-top">「人生路上難免迷茫，</h1>
+    <h1 class="float-down" style="animation-delay: 0.2s">盡力做好自己就好。」</h1>
+    <p id="home-greeting" class="float-down" style="animation-delay: 0.4s">記得好好照顧自己喔！</p>
+</div>
+
+<script>
+ const now = new Date().getHours();
+ const greeting = document.getElementById("home-greeting")
+ greeting.textContent = 
+   now < 6 || now > 22 ? "夜已深，記得早點睡喔！" :
+   now < 12 ? "早安，記得吃早餐喔！" :
+   now < 17 ? "午安，記得吃午餐喔！" :
+   now < 21 ? "晚安，記得吃晚餐喔！" :
+   "辛苦了，早點休息吧！"
+</script>
+
+<div class="float-up" style="animation-delay: 0.6s" id="home-content-contianer">
+  <a href="mailto:penguin@niugnep.idv.tw"><i class="nf nf-md-email" title="Email"></i></a>
+  <a href="https://youtube.com/@StupidestJack"><i class="nf nf-fa-youtube" title="YouTube"></i></a>
+  <a href="https://bsky.app/profile/niugnep.idv.tw"><i class="nf nf-fae-butterfly" title="Bluesky"></i></a>
+  <a href="https://github.com/Niugnep65535"><i class="nf nf-dev-github" title="GitHub"></i></a>
+  <a href="https://codeberg.org/niugnep87"><i class="nf nf-linux-codeberg" title="Codeberg"></i></a>
+  <a href="/index.xml"><i class="nf nf-fa-rss_square" title="RSS"></i></a>
+</div>
+
+<hr class="float-up" style="animation-delay: 0.8s">
+
+<h2 style="text-align: center; animation-delay: 1s;" class="float-up">我是誰？</h2>
+<div class="bento-grid">
+  <div style="animation-delay: 1.2s; grid-column: span 4;" class="float-up bento-card">
+    <h3>自我介紹</h3>
+    <p>
+      各位好，這裡是 Niugnep。<br>
+      現年 14 歲，出生於 2012 年。會點程式，開源愛好者，INFP-T。<br>
+      喜歡寫點莫名其妙的東西，所以我的 GitHub 非常亂。<br>
+      <a href="/about">關於我的更多內容 ↗</a>      
+    </p>
+  </div>
+  <div style="animation-delay: 1.4s; grid-column: span 2;" class="float-up bento-card">
+    <h3>學校</h3>
+    <img src="/img/filtered.jpg" />
+  </div>
+  <div style="animation-delay: 1.6s; grid-column: span 3;" class="float-up bento-card">
+    <h3>能力列表</h3>
+    <div id="home-skills" class="skills-grid">
+      <!-- 第一排：HTML CSS JS jQuery Git -->
+      <i class="skill-item nf nf-dev-html5" title="HTML"></i>
+      <i class="skill-item nf nf-dev-css3" title="CSS"></i>
+      <i class="skill-item nf nf-dev-javascript" title="JavaScript"></i>
+      <i class="skill-item nf nf-dev-jquery" title="jQuery"></i>
+      <i class="skill-item nf nf-dev-git" title="Git"></i>
+
+      <!-- 第二排：GitHub Bash Linux Hugo Kotlin -->
+      <i class="skill-item nf nf-fa-github" title="GitHub"></i>
+      <i class="skill-item nf nf-dev-bash" title="Bash"></i>
+      <i class="skill-item nf nf-fa-linux" title="Linux"></i>
+      <i class="skill-item nf nf-dev-hugo" title="Hugo"></i>
+      <i class="skill-item nf nf-dev-kotlin" title="Kotlin"></i>
+
+      <!-- 第三排：Podman C# C .NET Python -->
+      <i class="skill-item nf nf-dev-docker" title="Docker"></i>
+      <i class="skill-item nf nf-dev-csharp" title="C#"></i>
+      <i class="skill-item nf nf-dev-c" title="C"></i>
+      <i class="skill-item nf nf-md-dot_net" title=".NET"></i>
+      <i class="skill-item nf nf-dev-python" title="Python"></i>
+    </div>  
+  </div>
+  <div style="animation-delay: 1.8s; grid-column: span 3" class="float-up bento-card">
+    <h3>最近喜歡的音樂</h3>
+    <div class="music-preview" style="text-align: center; gap: 0; display: flex; margin: 0 auto">
+      <img src="/do_not_reboot.jpg" width="40%"/>
+      <div style="margin-left: 1rem; text-align: left;">
+        <h4 style="font-size: 1.25rem; margin: 0;"><a href="https://www.youtube.com/watch?v=qF232RR-NvM">Neurotoxin</a></h4>
+        <span style="font-size: 0.75rem; margin: 0;">Evil Neuro</span><br>
+        <progress value="60" max="206" id="file"></progress>
+        <!-- 1:00 / 3:26 -->
+      </div>
+    </div>
+  </div>
+</div>
+<h2 style="text-align: center; animation-delay: 2s;" class="float-up">全新文章</h2>
+<div class="posts-flex">
+  {{ range $index, $page := first 5 (where .Site.RegularPages "Section" "blog") }}
+    <a href="{{ $page.RelPermalink }}" 
+        class="bento-card post-card float-up" 
+        style="animation-delay: {{ add 2.2 ( mul $index 0.2 ) }}s;">
+      <time datetime="{{ $page.Date.Format "2006-01-02" }}">{{ $page.Date.Format "2006-01-02" }}</time>
+      <h3>{{ $page.Title }}</h3>
+      <p>{{ $page.Summary | plainify | truncate 60 }}</p>
+    </a>
+  {{ end }}
+</div>
+
+<h2 style="text-align: center; animation-delay: 3.2s;" class="float-up">專案</h2>
+<div class="project-grid">
+  <!-- 1. mirai-cursors -->
+  <article class="bento-card project-card float-up" style="animation-delay: 3.4s;">
+    <h3>mirai-cursors</h3>
+    <p>米拉的滑鼠游標 for Linux</p>
+    <div class="project-tags">
+      <span>Python</span>
+      <span>Xcursor</span>
+    </div>
+    <div class="project-footer">
+      <span class="license">
+        <a class="home-project-license" href="https://github.com/Niugnep65535/mirai-cursors/blob/main/LICENSE.md" title="所有權利保留" target="_blank" rel="noopener">ARR</a>
+        <span> / </span>
+        <a class="home-project-license" href="https://opensource.org/license/mit" target="_blank" rel="noopener">MIT</a>
+      </span>
+      <a class="repo-link" href="https://github.com/Niugnep65535/mirai-cursors" target="_blank" rel="noopener">查看專案 ↗</a>
+    </div>
+  </article>
+
+  <!-- 2. apk3027 -->
+  <article class="bento-card project-card float-up" style="animation-delay: 3.6s;">
+    <h3>apk3027</h3>
+    <p>嘲諷 Google 在 2027 的 APK</p>
+    <div class="project-tags">
+      <span>Python</span>
+    </div>
+    <div class="project-footer">
+      <span class="license">
+        <a class="home-project-license" href="https://opensource.org/license/agpl-3.0" title="GNU Affero General Public License v3.0" target="_blank" rel="noopener">AGPL-3.0</a>
+      </span>
+      <a class="repo-link" href="https://github.com/Niugnep65535/apk3027" target="_blank" rel="noopener">查看專案 ↗</a>
+    </div>
+  </article>
+
+  <!-- 3. PWA Maker -->
+  <article class="bento-card project-card float-up" style="animation-delay: 3.8s;">
+    <h3>PWA Maker</h3>
+    <p>製造 PWA 捷徑的工具</p>
+    <div class="project-tags">
+      <span>Kotlin</span>
+      <span class="slop-warning" title="你知道的太多了">AI slop</span>
+    </div>
+    <div class="project-footer">
+      <span class="license">
+        <a class="home-project-license" href="https://opensource.org/license/gpl-3.0" title="GNU General Public License v3.0" target="_blank" rel="noopener">GPL-3.0</a>
+      </span>
+      <a class="repo-link" href="https://github.com/Niugnep65535/PWAMaker" target="_blank" rel="noopener">查看專案 ↗</a>
+    </div>
+  </article>
+
+  <!-- 4. NightlyTree -->
+  <article class="bento-card project-card float-up" style="animation-delay: 4s;">
+    <h3>NightlyTree</h3>
+    <p>適用於 Windows 2000+ 的抗藍光小程式（已停更）</p>
+    <div class="project-tags">
+      <span>C#</span>
+      <span>.NET Framework 2.0</span>
+    </div>
+    <div class="project-footer">
+      <span class="license">
+        <a class="home-project-license" href="https://opensource.org/license/gpl-3.0" title="GNU General Public License v3.0" target="_blank" rel="noopener">GPL-3.0</a>
+      </span>
+      <a class="repo-link" href="https://github.com/Niugnep65535/NightlyTree" target="_blank" rel="noopener">查看專案 ↗</a>
+    </div>
+  </article>
+</div>
+
+<h2 style="text-align: center; animation-delay: 4s;" class="float-up">成就</h2>
+<div class="achi-grid">
+  <div style="animation-delay: 4.2s;" class="float-up achi-card">
+    <h3>第 56 屆全國技能競賽決賽青少年組商務軟體設計第三名</h3>
+    <time>2026</time>
+  </div>
+  <div style="animation-delay: 4.4s;" class="float-up achi-card">
+    <h3>第 56 屆全國技能競賽區域技能競賽北區青少年組商務軟體設計第三名</h3>
+    <time>2026</time>
+  </div>
+  <div style="animation-delay: 4.6s;" class="float-up achi-card">
+    <h3>通過 ITS JavaScript 證照</h3>
+    <time>2025</time>
+  </div>
+  <div style="animation-delay: 4.8s;" class="float-up achi-card">
+    <h3>通過 ITS Python 證照</h3>
+    <time>2024</time>
+  </div>
+  <div style="animation-delay: 5s;" class="float-up achi-card">
+    <h3>中華民國合氣道推廣訓練協進會會內四級</h3>
+    <span>非資訊相關</span> <time>2026</time> 
+  </div>
+</div>
+
+<p style="animation-delay: 5.2s; text-align: center;" class="float-up"><del>別告訴糸紗奈姊姊我抄她的</del></p>
+
+{{ end }}
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}" dir="{{ or site.Language.Direction `ltr` }}">
+<head>
+  {{ partial "head.html" . }}
+</head>
+<body>
+  <header>
+    <div id="header">
+      {{ partial "header.html" . }}
+    </div>
+  </header>
+  <main id="home-main">
+    {{ block "main" . }}{{ end }}
+  </main>
+  <footer>
+    <div id="footer">
+      {{ partial "footer.html" . }}
+    </div>
+  </footer>
+  {{ partial "search.html" (dict "menuID" "main" "page" .) }}
+</body>
+</html>

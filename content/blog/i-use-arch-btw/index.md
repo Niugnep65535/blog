@@ -1,6 +1,7 @@
 ---
 title: I use Arch, btw.
 date: 2026-06-29
+tags: ["Linux", "桌面環境"]
 draft: false
 ---
 不知不覺間，我也用了兩個月半的Arch Linux了。  

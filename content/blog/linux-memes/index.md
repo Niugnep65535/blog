@@ -1,6 +1,7 @@
 ---
 title: 自製的Linux梗圖分享
 date: 2026-05-24
+tags: ["Linux", "網路文化"]
 draft: false
 ---
 接下來這些可能會有點離譜，

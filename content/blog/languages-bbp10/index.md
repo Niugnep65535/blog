@@ -1,6 +1,7 @@
 ---
 title: 靠腰 feat. BlogBlogParty 10
 date: 2026-10-07
+tags: ["網路文化", "BlogBlog 同樂會"]
 draft: false
 ---
  > [!TIP]

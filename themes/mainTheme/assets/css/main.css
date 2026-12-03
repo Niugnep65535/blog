@@ -1,75 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Huninn&display=swap');
+
+@import "components/vars.css";
+@import "components/base.css";
 @import "components/header.css";
 @import "components/footer.css";
-@import "components/vars.css";
 @import "components/blockquote.css";
 @import "components/anchor.css";
-@import "components/pagination.css";
-
-body {
-  color: var(--text-color);
-  font-family: sans-serif;
-  line-height: 1.5;
-  margin: 0;
-  background-color: var(--background-color);
-
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
-
-/* 讓中間的 main 自動把剩餘空間撐開，把 footer 往下推 */
-main {
-  flex: 1;
-  width: 100%;
-  max-width: 75ch; /* 大約 760px，剛好是閱讀最舒服的單行字數 */
-  margin: 0 auto;  /* 水平置中 */
-  padding: 0 1.25rem; /* 手機版左右保留 20px 呼吸空間，不會貼死邊框 */
-  margin-top: 2rem; /* 預留 header 高度，避免被 header 遮住 */
-   box-sizing: border-box;
-}
-
-a {
-  color: var(--color-primary);
-  text-decoration: none;
-}
-
-a:hover {
-  font-weight: bold;
-}
-
-section {
-  border: none; /* Optional visible border */
-  border-radius: 12px;    /* Rounds all four corners */
-  padding: 1rem;          /* Adds padding inside the section */
-  margin-bottom: 1rem;    /* Adds space below each section */
-  background-color: var(--section-bg); /* Optional background color */
-}
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-bottom: 1rem;
-}
-
-th, td {
-  border: 1px solid var(--secondary-text-color);
-  padding: 0.5rem;
-  text-align: left;
-}
-
-th {
-  border-bottom: 2px solid var(--secondary-text-color);
-}
-
-img {
-  max-width: 100%;
-}
-
-mark {
-    background-color: var(--yellow);
-}
-
-hr {
-	opacity: 0;
-	margin: 10px
-}
+@import "components/post-layout.css";
+@import "components/archives.css";
+@import "components/search.css";
+@import "components/code.css";
+@import "components/content.css";
+@import "components/tailwind.css";
+@import "components/home.css";

@@ -1,6 +1,7 @@
 ---
 title: 晚上不睡覺 feat. BlogBlogParty 09
 date: 2026-09-22
+tags: ["校園生活", "生活", "BlogBlog 同樂會"]
 ---
  > [!TIP]
  > 此為鄙人的 Blog Blog Party 第九期投稿文章－－由 Jason Lai 負責的主題「[晚上不睡覺](https://jasonjlai.net/zh/3pwriting/stay-up.html)」。如果你有部落格，也邀請你來投稿。

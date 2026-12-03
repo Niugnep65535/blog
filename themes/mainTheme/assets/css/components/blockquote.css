@@ -1,49 +1,42 @@
-/* === 一般引用區塊 === */
 blockquote {
-    margin: 1.5rem 0;
-    padding: 0.9rem 1.25rem;
-    border: 1px solid transparent;
-    border-radius: 8px;
-    border-left: 4px solid var(--secondary-text-color);
-    color: var(--text-color);
+  margin: 1.5rem 0;
+  padding: 0.9rem 1.25rem;
+  border: 1px solid transparent;
+  border-left: 4px solid var(--secondary-text-color);
+  border-radius: 8px;
+  color: var(--text-color);
 }
 
 blockquote > :first-child {
-    margin-top: 0;
+  margin-top: 0;
 }
 
 blockquote > :last-child {
-    margin-bottom: 0;
+  margin-bottom: 0;
 }
 
-/* === GitHub 風格提示框（[!IMPORTANT]、[!CAUTION] 等） === */
 blockquote.alert .alert-title {
-    font-weight: 700;
-    margin-bottom: 0.35rem;
-    color: var(--text-color);
+  margin-bottom: 0.35rem;
+  color: var(--text-color);
+  font-weight: 700;
 }
 
-/* Important（紫色） */
 blockquote.alert-important {
-    border-left: 4px solid var(--purple);
+  border-left-color: var(--purple);
 }
 
-/* Caution（紅色） */
 blockquote.alert-caution {
-    border-left: 4px solid var(--red);
+  border-left-color: var(--red);
 }
 
-/* Note（藍色） */
 blockquote.alert-note {
-    border-left: 4px solid var(--blue);
+  border-left-color: var(--blue);
 }
 
-/* Tip（綠色） */
 blockquote.alert-tip {
-    border-left: 4px solid var(--green);
+  border-left-color: var(--green);
 }
 
-/* Warning（黃色） */
 blockquote.alert-warning {
-    border-left: 4px solid var(--yellow);
+  border-left-color: var(--yellow);
 }

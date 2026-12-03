@@ -2,12 +2,8 @@
 baseurl: "https://niugnep.idv.tw/"
 locale: "zh-Hant"
 defaultContentLanguage: "zh-tw"
-title: "Niugnep 的部落格"
-<<<<<<< HEAD
+title: "Niugnep 的小窩"
 theme: "mainTheme"
-=======
-theme: "hextra"
->>>>>>> main
 
 # import hextra as module
 #module:
@@ -26,42 +22,33 @@ markup:
 
 menu:
   main:
-    - name: "所有文章"
-      pageRef: /blog
+    - name: "文章串"
+      url: /blog
       weight: 1
 
-  #  - name: "分類"
-  #    pageRef: /categories
-  #    weight: 2
-
-  #  - name: "標籤"
-  #    pageRef: /tags
-  #    weight: 3
+    - name: "存檔"
+      url: /archives
+      weight: 2
 
     - name: "部落捲"
-      pageRef: /blogroll
-      weight: 4
+      url: /blogroll
+      weight: 3
 
     - name: "關於"
-      pageRef: /about
-      weight: 5
+      url: /about
+      weight: 4
 
     - name: "愛用"
-      pageRef: /use
-      weight: 6
+      url: /use
+      weight: 5
 
     - name: "近況"
-      pageRef: /now
+      url: /now
+      weight: 6
+
+    - name: "存檔點"
+      url: /checkpoint
       weight: 7
-      
-    - name: "紀錄點"
-      pageRef: /checkpoint
-      weight: 8
-      
-    - name: "原始碼"
-      pageRef: https://github.com/Niugnep65535/blog
-      weight: 9
-  
 
 pagination:
   disableAliases: false
@@ -80,14 +67,6 @@ params:
   editURL:
     enable: true
     base: "https://github.com/Niugnep65535/blog/blob/main/content"
-
-  # Search
-  search:
-    enable: true
-    type: flexsearch
-    flexsearch:
-      # index page by: content | summary | heading | title
-      index: content
       
   favicon:
     png: /img/favicon.png
@@ -106,7 +85,6 @@ params:
 hasCJKLanguage: true
 imaging:
   resampleFilter: lanczos
-<<<<<<< HEAD
   anchor: smart
   jpeg:
     quality: 85
@@ -114,7 +92,9 @@ imaging:
     quality: 85
   avif:
     quality: 85
-=======
-  quality: 75
-  anchor: smart
->>>>>>> main
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON

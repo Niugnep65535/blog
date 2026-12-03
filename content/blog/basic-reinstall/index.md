@@ -1,6 +1,7 @@
 ---
 title: Distro Hopping的一點皮毛筆記
 date: 2026-08-25
+tags: ["Linux"]
 draft: false
 ---
 因為這陣子常常換系統（Arch -> Debian -> Ubuntu -> Kubuntu），決定把換系統的操作整理一下給大家參考。

@@ -1,0 +1,84 @@
+.float-up {
+    opacity: 0;
+    transform: translateY(40px);
+
+    animation: floatUp 0.5s ease-out forwards;
+}
+
+.float-down {
+    opacity: 0;
+    transform: translateY(-40px);
+
+    animation: floatDown 0.5s ease-out forwards;
+}
+
+.fadein-right {
+    opacity: 0;
+    transform: translateX(60px);
+    animation: fadeInRight 0.3s ease-out forwards;
+}
+
+.fadeout-right {
+    opacity: 1;
+    transform: translateX(0);
+    animation: fadeOutRight 0.7s ease-in forwards;
+}
+
+.delaying-contianer *:nth-child(1) { animation-delay: 0s; }
+.delaying-contianer *:nth-child(2) { animation-delay: 0.15s; }
+.delaying-contianer *:nth-child(3) { animation-delay: 0.3s; }
+.delaying-contianer *:nth-child(4) { animation-delay: 0.45s; }
+.delaying-contianer *:nth-child(5) { animation-delay: 0.6s; }
+
+.no-border-table {
+    border: none;
+}
+.no-border-table * {
+    border: none;
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeOutRight {
+    from {
+        opacity: 1;
+        transform: translateX(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+}
+
+@keyframes floatUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes floatDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

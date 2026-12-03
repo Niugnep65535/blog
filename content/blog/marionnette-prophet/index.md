@@ -1,6 +1,7 @@
 ---
 title: 小喵是預言家
 date: 2026-11-29
+tags: ["科技", "網路文化"]
 ---
 沒題材了，拿[前陣子的 bsky 文章](https://bsky.app/profile/niugnep.idv.tw/post/3mwazhls52c2q)炒個冷飯。
 

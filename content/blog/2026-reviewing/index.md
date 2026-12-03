@@ -1,6 +1,7 @@
 ---
 title: Free as in Freedom —— Niugnep 的 2026 回顧
 date: 2026-12-25
+tags: ["個人隨筆", "年度回顧"]
 draft: true
 ---
 > [!IMPORTANT]

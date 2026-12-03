@@ -2,6 +2,7 @@
 title: 為什麼 Codeberg 比 GitHub 更適合放部落格？
 date: 2026-07-09
 draft: false
+tags: ["部落格", "自由軟體"]
 ---
 就在今天，我正式把自己的部落格遷移到了Codeberg。
 

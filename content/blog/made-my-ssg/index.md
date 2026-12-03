@@ -1,6 +1,7 @@
 ---
 title: 我寫了個自己的SSG...
 date: 2026-05-14
+tags: ["程式開發", "部落格"]
 draft: false
 ---
 > [!NOTE]

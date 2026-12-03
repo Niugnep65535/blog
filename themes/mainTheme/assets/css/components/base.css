@@ -1,0 +1,136 @@
+body {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  margin: 0;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: var(--font-family);
+  line-height: 1.5;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  box-sizing: border-box;
+  margin: 2rem 0;
+  padding: 0 1.25rem;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  font-weight: bold;
+}
+
+h1 {
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+}
+
+section {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: none;
+  border-radius: 12px;
+  background-color: var(--section-bg);
+}
+
+table {
+  width: 100%;
+  margin-bottom: 1rem;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.5rem;
+  border: 1px solid var(--secondary-text-color);
+  text-align: left;
+}
+
+th {
+  border-bottom-width: 2px;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+mark {
+  background-color: var(--yellow);
+}
+
+hr {
+  margin: 2.5rem 0;
+  overflow: visible;
+  border: none;
+  text-align: center;
+}
+
+hr::after {
+  display: inline-block;
+  padding-left: 0.75rem;
+  color: var(--secondary-text-color);
+  content: "✧ ✧ ✧";
+  font-size: 1rem;
+  letter-spacing: 0.75rem;
+}
+
+* {
+  scrollbar-color: var(--secondary-text-color) transparent;
+  scrollbar-width: thin;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: var(--chrome-bg);
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--secondary-text-color);
+}
+
+progress {
+    height: 3px;
+    /* 1. 清除瀏覽器預設外觀 */
+    -webkit-appearance: none;
+    appearance: none;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: var(--ctp-base); /* Firefox 的底槽顏色寫在這裡 */
+  }
+
+  /* 2. Chrome / Edge / Safari 的「底槽」 */
+  progress::-webkit-progress-bar {
+    background-color: var(--ctp-base);
+    border-radius: 10px;
+  }
+
+  /* 3. Chrome / Edge / Safari 的「進度條本體」 */
+  progress::-webkit-progress-value {
+    background: var(--ctp-blue);
+    border-radius: 10px;
+    transition: width 0.3s ease;
+  }
+
+  /* 4. Firefox 的「進度條本體」 */
+  progress::-moz-progress-bar {
+    background: var(--ctp-blue);
+    border-radius: 10px;
+  }

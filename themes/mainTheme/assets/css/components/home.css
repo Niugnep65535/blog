@@ -407,6 +407,12 @@
         max-height: 42rem;
     }
 
+    /* The desktop slogan is indented by 5rem; remove that offset on phones so
+       the text keeps the full banner width and wraps naturally. */
+    #home-slogan {
+        margin-left: 0;
+    }
+
     #home-banner h1 {
         margin: 0 1.25rem;
         font-size: clamp(1.6rem, 7vw, 2.25rem);

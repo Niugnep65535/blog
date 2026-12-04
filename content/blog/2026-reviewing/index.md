@@ -32,9 +32,13 @@ draft: true
 
 才過了約莫兩天吧，我跳到了 Arch。當時的理由也很簡單：「CachyOS 太簡單了，沒難度」，純粹的 nerd 心態😅
 
-不過後續又跳了 Debian、Ubuntu、Fedora等發行版，最後選擇了 Debian。
+不過後續又跳了 Debian、Ubuntu、Fedora 等發行版，最後因為習慣與生態回到了 Arch。
 
-<!-- TODO: 放 fastfetch -->
+這也蠻神秘的，我好像有某種體質，常常 Arch 怎麼用怎麼不掛。（雖然新手還是不推薦 Arch）
+
+![](Screenshot_20261204_181506.png)
+
+（桌布截圖自 Evil Neuro 的[《Neurotoxin》](https://www.youtube.com/watch?v=qF232RR-NvM)MV）
 
 ## 自由軟體
 受到 [Ivon](https://ivonblog.com) 的啟發，以及 Keep Android Open 的影響，我也開始接觸自由軟體。不知何時開始受到了 RMS 等人的影響，覺得萬般皆下品，唯有自由高。
@@ -91,9 +95,9 @@ draft: true
 
 我一開始受到 [Ivon](https://ivonblog.com) 啟發才撰寫部落格。半年過去，已然成為日常。
 
-在 [BlogBlog.Club](https://blogblog.club) 之類的網站找到更多同好，甚至交到在網路上的朋友（[Leaf](https://blog.新葉喵.com)、[It's小白](https://itsxiaobai.codeberg.page/pages/)）。
+在 [BlogBlog.Club](https://blogblog.club) 之類的網站找到更多同好，甚至交到在網路上的朋友（[A 吉胖](https://fatapple0406.github.io)、[Leaf](https://blog.新葉喵.com)、[It's小白](https://itsxiaobai.codeberg.page/pages/)）。
 
-甚至我去 [IndiePing](https://indieping.giveanornot.com/) 自搜都能找到 [ttheng](https://microblog.ttheng.com/)、[ordinarykuma](https://ordinarykuma.bearblog.dev/)、[Pront](https://prontlin.com/) 找到我。
+甚至我去 [IndiePing](https://indieping.giveanornot.com/) 自搜都能找到 [ttheng](https://microblog.ttheng.com/)、[ordinarykuma](https://ordinarykuma.bearblog.dev/)、[Pront](https://prontlin.com/) 有發現我。
 
 非常感謝他們！
 

@@ -33,7 +33,7 @@ a::after {
   height: 2px;
   bottom: -2px;
   left: 0;
-  background-color: #0070f3;
+  background-color: var(--color-primary);
   transform: scaleX(0);
   transform-origin: bottom right;
   transition: transform 0.25s ease-out;

@@ -20,12 +20,28 @@ main {
 }
 
 a {
+  position: relative;
+  display: inline-block;
   color: var(--color-primary);
   text-decoration: none;
 }
 
-a:hover {
-  font-weight: bold;
+a::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background-color: #0070f3;
+  transform: scaleX(0);
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+
+a:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
 }
 
 h1 {

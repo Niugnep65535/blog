@@ -1,12 +1,14 @@
 {{ define "main" }}
-<h1>{{ .Title }} <small>({{ len .Pages }})</small></h1>
+    <article style="width: 75ch;">
+        <h1>{{ .Title }} <small>({{ len .Pages }})</small></h1>
 
-<ul class="archive-list">
-{{- range .Pages -}}
-<li>
-    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
-    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-</li>
-{{- end -}}
-</ul>
+        <ul class="archive-list">
+        {{- range .Pages -}}
+        <li>
+            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </li>
+        {{- end -}}
+        </ul>
+    </article>
 {{ end }}

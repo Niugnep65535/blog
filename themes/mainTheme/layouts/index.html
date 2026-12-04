@@ -1,97 +1,75 @@
 {{ define "main" }}
+{{ $home := hugo.Data.home }}
+
 <div id="home-banner">
-    <div id="home-slogan">
-      <noscript>
-        <span class="noscript-tag float-down">
-          <i class="nf nf-fa-warning"></i> 你的瀏覽器未開啟 JavaScript，部分特效可能不可用（是個勇士）
-        </span>
-      </noscript> 
-      <h1 class="float-down">「人生路上難免迷茫，</h1>
-      <h1 class="float-down" style="animation-delay: 0.2s;">盡力做好自己就好。」</h1>
-    </div>
-    <p id="home-greeting" class="float-down" style="animation-delay: 0.4s;">記得好好照顧自己喔！</p>
+  <div id="home-slogan">
+    <noscript>
+      <span class="noscript-tag float-down">
+        <i class="nf nf-fa-warning"></i> 你的瀏覽器未開啟 JavaScript，部分特效可能不可用（是個勇士）
+      </span>
+    </noscript>
+    <h1 class="float-down">「人生路上難免迷茫，</h1>
+    <h1 class="float-down" style="animation-delay: 0.2s;">盡力做好自己就好。」</h1>
+  </div>
+  <p id="home-greeting" class="float-down" style="animation-delay: 0.4s;">記得好好照顧自己喔！</p>
 </div>
 
 <script>
- const now = new Date().getHours();
- const greeting = document.getElementById("home-greeting")
- greeting.textContent = 
-   now < 6 || now > 22 ? "夜已深，記得早點睡喔！" :
-   now < 12 ? "早安，記得吃早餐喔！" :
-   now < 17 ? "午安，記得吃午餐喔！" :
-   now < 21 ? "晚安，記得吃晚餐喔！" :
-   "辛苦了，早點休息吧！"
+  const now = new Date().getHours();
+  const greeting = document.getElementById("home-greeting");
+  greeting.textContent =
+    now < 6 || now > 22 ? "夜已深，記得早點睡喔！" :
+    now < 12 ? "早安，記得吃早餐喔！" :
+    now < 17 ? "午安，記得吃午餐喔！" :
+    now < 21 ? "晚安，記得吃晚餐喔！" :
+    "辛苦了，早點休息吧！";
 </script>
 
 <div class="float-up" id="home-content-contianer">
-  <a href="mailto:penguin@niugnep.idv.tw"><i class="nf nf-md-email" title="Email"></i></a>
-  <a href="https://youtube.com/@StupidestJack"><i class="nf nf-fa-youtube" title="YouTube"></i></a>
-  <a href="https://bsky.app/profile/niugnep.idv.tw"><i class="nf nf-fae-butterfly" title="Bluesky"></i></a>
-  <a href="https://github.com/Niugnep65535"><i class="nf nf-dev-github" title="GitHub"></i></a>
-  <a href="https://codeberg.org/niugnep87"><i class="nf nf-linux-codeberg" title="Codeberg"></i></a>
-  <a href="/index.xml"><i class="nf nf-fa-rss_square" title="RSS"></i></a>
+  {{ range $home.socials }}
+    <a href="{{ .url }}"><i class="nf {{ .icon }}" title="{{ .name }}"></i></a>
+  {{ end }}
 </div>
 
 <hr class="float-up">
 
 <h2 style="text-align: center;" class="float-up">我是誰？</h2>
 <div class="bento-grid">
-  <div style="grid-column: span 4;" class="float-up bento-card">
-    <h3>自我介紹</h3>
-    <p>
-      各位好，這裡是 Niugnep。<br>
-      現年 14 歲，出生於 2012 年。會點程式，開源愛好者，INFP-T。<br>
-      喜歡寫點莫名其妙的東西，所以我的 GitHub 非常亂。<br>
-      <a href="/about">關於我的更多內容 ↗</a>      
-    </p>
-  </div>
-  <div style="grid-column: span 2;" class="float-up bento-card">
-    <h3>學校</h3>
+  {{ partial "bento-open.html" (dict "span" 4 "title" "自我介紹") }}
+  {{ range $home.about }}
+    <span>{{ . }}</span><br>
+  {{ end }}
+  <a href="/about">關於我的更多內容 ↗</a>
+  {{ partial "bento-close.html "}}
+
+  {{ partial "bento-open.html" (dict "span" 2 "title" "學校") }}
     <img src="/img/filtered.jpg" />
-  </div>
-  <div style="grid-column: span 3;" class="float-up bento-card">
-    <h3>能力列表</h3>
+  {{ partial "bento-close.html "}}
+
+  {{ partial "bento-open.html" (dict "span" 3 "title" "能力列表") }}
     <div id="home-skills" class="skills-grid">
-      <!-- 第一排：HTML CSS JS jQuery Git -->
-      <i class="skill-item nf nf-dev-html5" title="HTML"></i>
-      <i class="skill-item nf nf-dev-css3" title="CSS"></i>
-      <i class="skill-item nf nf-dev-javascript" title="JavaScript"></i>
-      <i class="skill-item nf nf-dev-jquery" title="jQuery"></i>
-      <i class="skill-item nf nf-dev-git" title="Git"></i>
-
-      <!-- 第二排：GitHub Bash Linux Hugo Kotlin -->
-      <i class="skill-item nf nf-fa-github" title="GitHub"></i>
-      <i class="skill-item nf nf-dev-bash" title="Bash"></i>
-      <i class="skill-item nf nf-fa-linux" title="Linux"></i>
-      <i class="skill-item nf nf-dev-hugo" title="Hugo"></i>
-      <i class="skill-item nf nf-dev-kotlin" title="Kotlin"></i>
-
-      <!-- 第三排：Podman C# C .NET Python -->
-      <i class="skill-item nf nf-dev-docker" title="Docker"></i>
-      <i class="skill-item nf nf-dev-csharp" title="C#"></i>
-      <i class="skill-item nf nf-dev-c" title="C"></i>
-      <i class="skill-item nf nf-md-dot_net" title=".NET"></i>
-      <i class="skill-item nf nf-dev-python" title="Python"></i>
-    </div>  
-  </div>
-  <div style="grid-column: span 3" class="float-up bento-card">
-    <h3>最近喜歡的音樂</h3>
+      {{ range $home.skills }}
+        <i class="skill-item nf {{ .icon }}" title="{{ .name }}"></i>
+      {{ end }}
+    </div>
+  {{ partial "bento-close.html "}}
+  
+  {{ partial "bento-open.html" (dict "span" 3 "title" "最近喜歡的音樂") }}
     <div class="music-preview" style="text-align: center; gap: 0; display: flex; margin: 0 auto">
-      <img src="/do_not_reboot.jpg" width="40%"/>
+      <img src={{ $home.music.cover }} width="40%"/>
       <div style="margin-left: 1rem; text-align: left;">
-        <h4 style="font-size: 1.25rem; margin: 0;"><a href="https://www.youtube.com/watch?v=qF232RR-NvM">Neurotoxin</a></h4>
-        <span style="font-size: 0.75rem; margin: 0;">Evil Neuro</span><br>
-        <progress value="60" max="206" id="file"></progress>
-        <!-- 1:00 / 3:26 -->
+        <h4 style="font-size: 1.25rem; margin: 0;"><a href="{{ $home.music.url }}">{{ $home.music.title }}</a></h4>
+        <span style="font-size: 0.75rem; margin: 0;">{{ $home.music.artist }}</span><br>
+        <progress value={{ math.Min 60 $home.music.len }} max={{ $home.music.len }} id="file"></progress>
       </div>
     </div>
-  </div>
+  {{ partial "bento-close.html "}}
 </div>
+
 <h2 style="text-align: center;" class="float-up">全新文章</h2>
-<div class="posts-flex">
+<div class="posts-flex float-up">
   {{ range $page := first 5 (where .Site.RegularPages "Section" "blog") }}
-    <a href="{{ $page.RelPermalink }}" 
-        class="bento-card post-card float-up">
+    <a href="{{ $page.RelPermalink }}" class="bento-card post-card dont-observe">
       <time datetime="{{ $page.Date.Format "2006-01-02" }}">{{ $page.Date.Format "2006-01-02" }}</time>
       <h3>{{ $page.Title }}</h3>
       <p>{{ $page.Summary | plainify | truncate 60 }}</p>
@@ -101,127 +79,61 @@
 
 <h2 style="text-align: center;" class="float-up">專案</h2>
 <div class="project-grid">
-  <!-- 1. mirai-cursors -->
-  <article class="bento-card project-card float-up">
-    <h3>mirai-cursors</h3>
-    <p>米拉的滑鼠游標 for Linux</p>
-    <div class="project-tags">
-      <span>Python</span>
-      <span>Xcursor</span>
-    </div>
-    <div class="project-footer">
-      <span class="license">
-        <a class="home-project-license" href="https://github.com/Niugnep65535/mirai-cursors/blob/main/LICENSE.md" title="所有權利保留" target="_blank" rel="noopener">ARR</a>
-        <span> / </span>
-        <a class="home-project-license" href="https://opensource.org/license/mit" target="_blank" rel="noopener">MIT</a>
-      </span>
-      <a class="repo-link" href="https://github.com/Niugnep65535/mirai-cursors" target="_blank" rel="noopener">查看專案 ↗</a>
-    </div>
-  </article>
-
-  <!-- 2. apk3027 -->
-  <article class="bento-card project-card float-up">
-    <h3>apk3027</h3>
-    <p>嘲諷 Google 在 2027 的 APK</p>
-    <div class="project-tags">
-      <span>Python</span>
-    </div>
-    <div class="project-footer">
-      <span class="license">
-        <a class="home-project-license" href="https://opensource.org/license/agpl-3.0" title="GNU Affero General Public License v3.0" target="_blank" rel="noopener">AGPL-3.0</a>
-      </span>
-      <a class="repo-link" href="https://github.com/Niugnep65535/apk3027" target="_blank" rel="noopener">查看專案 ↗</a>
-    </div>
-  </article>
-
-  <!-- 3. PWA Maker -->
-  <article class="bento-card project-card float-up">
-    <h3>PWA Maker</h3>
-    <p>製造 PWA 捷徑的工具</p>
-    <div class="project-tags">
-      <span>Kotlin</span>
-      <span class="slop-warning" title="你知道的太多了">AI slop</span>
-    </div>
-    <div class="project-footer">
-      <span class="license">
-        <a class="home-project-license" href="https://opensource.org/license/gpl-3.0" title="GNU General Public License v3.0" target="_blank" rel="noopener">GPL-3.0</a>
-      </span>
-      <a class="repo-link" href="https://github.com/Niugnep65535/PWAMaker" target="_blank" rel="noopener">查看專案 ↗</a>
-    </div>
-  </article>
-
-  <!-- 4. NightlyTree -->
-  <article class="bento-card project-card float-up">
-    <h3>NightlyTree</h3>
-    <p>適用於 Windows 2000+ 的抗藍光小程式（已停更）</p>
-    <div class="project-tags">
-      <span>C#</span>
-      <span>.NET Framework 2.0</span>
-    </div>
-    <div class="project-footer">
-      <span class="license">
-        <a class="home-project-license" href="https://opensource.org/license/gpl-3.0" title="GNU General Public License v3.0" target="_blank" rel="noopener">GPL-3.0</a>
-      </span>
-      <a class="repo-link" href="https://github.com/Niugnep65535/NightlyTree" target="_blank" rel="noopener">查看專案 ↗</a>
-    </div>
-  </article>
+  {{ range $home.projects }}
+    <article class="bento-card project-card float-up">
+      <h3>{{ .name }}</h3>
+      <p>{{ .desc }}</p>
+      <div class="project-tags">
+        {{ range .tags }}
+          <span{{ if eq . "AI slop" }} class="slop-warning" title="你知道的太多了"{{ end }}>{{ . }}</span>
+        {{ end }}
+      </div>
+      <div class="project-footer">
+        <span class="license">
+          {{ range $i, $lic := .licenses }}
+            {{ if $i }}<span> / </span>{{ end }}
+            <a class="home-project-license" href="{{ $lic.url }}" {{ with $lic.title }}title="{{ . }}"{{ end }} target="_blank" rel="noopener">{{ $lic.name }}</a>
+          {{ end }}
+        </span>
+        <a class="repo-link" href="{{ .url }}" target="_blank" rel="noopener">查看專案 ↗</a>
+      </div>
+    </article>
+  {{ end }}
 </div>
 
 <h2 style="text-align: center;" class="float-up">成就</h2>
 <div class="achi-grid">
-  <div class="float-up achi-card">
-    <h3>第 56 屆全國技能競賽決賽青少年組商務軟體設計第三名</h3>
-    <time>2026</time>
-  </div>
-  <div class="float-up achi-card">
-    <h3>第 56 屆全國技能競賽區域技能競賽北區青少年組商務軟體設計第三名</h3>
-    <time>2026</time>
-  </div>
-  <div class="float-up achi-card">
-    <h3>通過 ITS JavaScript 證照</h3>
-    <time>2025</time>
-  </div>
-  <div class="float-up achi-card">
-    <h3>通過 ITS Python 證照</h3>
-    <time>2024</time>
-  </div>
-  <div class="float-up achi-card">
-    <h3>中華民國合氣道推廣訓練協進會會內四級</h3>
-    <span>非資訊相關</span> <time>2026</time> 
-  </div>
+  {{ range $home.achievements }}
+    <div class="float-up achi-card">
+      <h3>{{ .title }}</h3>
+      {{ with .note }}<span>{{ . }}</span> {{ end }}<time>{{ .year }}</time>
+    </div>
+  {{ end }}
 </div>
 
 <p style="text-align: center;" class="float-up"><del>別告訴糸紗奈姊姊我抄她的</del></p>
-
 {{ end }}
-
-
-
-
-
-
-
 
 
 <!DOCTYPE html>
 <html lang="{{ site.Language.Locale }}" dir="{{ or site.Language.Direction `ltr` }}">
-<head>
-  {{ partial "head.html" . }}
-</head>
-<body>
-  <header>
-    <div id="header">
-      {{ partial "header.html" . }}
-    </div>
-  </header>
-  <main id="home-main">
-    {{ block "main" . }}{{ end }}
-  </main>
-  <footer>
-    <div id="footer">
-      {{ partial "footer.html" . }}
-    </div>
-  </footer>
-  {{ partial "search.html" (dict "menuID" "main" "page" .) }}
-</body>
+  <head>
+    {{ partial "head.html" . }}
+  </head>
+  <body>
+    <header>
+      <div id="header">
+        {{ partial "header.html" . }}
+      </div>
+    </header>
+    <main id="home-main">
+      {{ block "main" . }}{{ end }}
+    </main>
+    <footer>
+      <div id="footer">
+       {{ partial "footer.html" . }}
+      </div>
+    </footer>
+    {{ partial "search.html" (dict "menuID" "main" "page" .) }}
+  </body>
 </html>

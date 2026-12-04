@@ -1,0 +1,83 @@
+about:
+  - 各位好，這裡是 Niugnep。
+  - 現年 14 歲，出生於 2012 年。會點程式，開源愛好者，INFP-T。
+  - 喜歡寫點莫名其妙的東西，所以我的 GitHub 非常亂。
+
+socials:
+  - name: Email
+    url: mailto:penguin@niugnep.idv.tw
+    icon: nf-md-email
+  - name: YouTube
+    url: https://youtube.com/@StupidestJack
+    icon: nf-fa-youtube
+  - name: Bluesky
+    url: https://bsky.app/profile/niugnep.idv.tw
+    icon: nf-fae-butterfly
+  - name: GitHub
+    url: https://github.com/Niugnep65535
+    icon: nf-dev-github
+  - name: Codeberg
+    url: https://codeberg.org/niugnep87
+    icon: nf-linux-codeberg
+  - name: RSS
+    url: /index.xml
+    icon: nf-fa-rss_square
+
+# One more doOoOoOoOoOoOose!
+music:
+  title: Neurotoxin
+  artist: Evil Neuro
+  url: https://www.youtube.com/watch?v=qF232RR-NvM
+  cover: /do_not_reboot.jpg
+  len: 206
+
+skills:
+  - { name: HTML, icon: nf-dev-html5 }
+  - { name: CSS, icon: nf-dev-css3 }
+  - { name: JavaScript, icon: nf-dev-javascript }
+  - { name: jQuery, icon: nf-dev-jquery }
+  - { name: Git, icon: nf-dev-git }
+  - { name: GitHub, icon: nf-fa-github }
+  - { name: Bash, icon: nf-dev-bash }
+  - { name: Linux, icon: nf-fa-linux }
+  - { name: Hugo, icon: nf-dev-hugo }
+  - { name: Kotlin, icon: nf-dev-kotlin }
+  - { name: Docker, icon: nf-dev-docker }
+  - { name: C#, icon: nf-dev-csharp }
+  - { name: C, icon: nf-dev-c }
+  - { name: .NET, icon: nf-md-dot_net }
+  - { name: Python, icon: nf-dev-python }
+
+projects:
+  - name: mirai-cursors
+    desc: 米拉的滑鼠游標 for Linux
+    url: https://github.com/Niugnep65535/mirai-cursors
+    tags: [Python, Xcursor]
+    licenses:
+      - { name: ARR, url: https://github.com/Niugnep65535/mirai-cursors/blob/main/LICENSE.md, title: 所有權利保留 }
+      - { name: MIT, url: https://opensource.org/license/mit }
+  - name: apk3027
+    desc: 嘲諷 Google 在 2027 的 APK
+    url: https://github.com/Niugnep65535/apk3027
+    tags: [Python]
+    licenses:
+      - { name: AGPL-3.0, url: https://opensource.org/license/agpl-3.0, title: GNU Affero General Public License v3.0 }
+  - name: PWA Maker
+    desc: 製造 PWA 捷徑的工具
+    url: https://github.com/Niugnep65535/PWAMaker
+    tags: [Kotlin, AI slop]
+    licenses:
+      - { name: GPL-3.0, url: https://opensource.org/license/gpl-3.0, title: GNU General Public License v3.0 }
+  - name: NightlyTree
+    desc: 適用於 Windows 2000+ 的抗藍光小程式（已停更）
+    url: https://github.com/Niugnep65535/NightlyTree
+    tags: [C#, .NET Framework 2.0]
+    licenses:
+      - { name: GPL-3.0, url: https://opensource.org/license/gpl-3.0, title: GNU General Public License v3.0 }
+
+achievements:
+  - { title: 第 56 屆全國技能競賽決賽青少年組商務軟體設計第三名, year: 2026 }
+  - { title: 第 56 屆全國技能競賽區域技能競賽北區青少年組商務軟體設計第三名, year: 2026 }
+  - { title: 通過 ITS JavaScript 證照, year: 2025 }
+  - { title: 通過 ITS Python 證照, year: 2024 }
+  - { title: 中華民國合氣道推廣訓練協進會會內四級, year: 2026, note: 非資訊相關 }

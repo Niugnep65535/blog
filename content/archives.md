@@ -1,5 +1,5 @@
 ---
-title: "文章存檔"
+title: "歷年文章"
 layout: "archives"
 url: "/archives/"
 build:

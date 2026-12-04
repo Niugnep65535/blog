@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{ with site.GetPage "blog" }}
 <article class="archive-page float-up">
-  <h1>文章存檔</h1>
+  <h1>歷年文章</h1>
   <p>目前共有 {{ len .RegularPages }} 篇文章</p>
 
   {{- with site.Taxonomies.tags -}}

@@ -180,10 +180,10 @@ if ('IntersectionObserver' in window) {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    document.querySelectorAll('.post-article, .article-content > *, .post-tags > *')
+    document.querySelectorAll('.post-article:not(.dont-observe), .article-content > *:not(.dont-observe), .post-tags > *:not(.dont-observe)')
         .forEach(el => el.classList.add('float-up'));
 
-    const items = document.querySelectorAll('.float-up, .float-down');
+    const items = document.querySelectorAll('.float-up:not(.dont-observe), .float-down:not(.dont-observe)');
     if (!('IntersectionObserver' in window)) {
         items.forEach(el => el.classList.add('is-visible'));
         return;

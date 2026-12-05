@@ -1,0 +1,234 @@
+#guestbook-widget {
+  --gb-border: color-mix(in srgb, var(--secondary-text-color) 30%, transparent);
+
+  width: 100%;
+  margin: 3rem 0 2rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid var(--gb-border);
+  border-radius: 1rem;
+  background: var(--section-bg);
+  box-sizing: border-box;
+}
+
+#guestbook-widget h3 {
+  margin: 0 0 1.25rem;
+  font-size: 1.4rem;
+}
+
+#guestbook-widget .gb-row {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+#guestbook-widget input,
+#guestbook-widget textarea {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  border: 1px solid var(--gb-border);
+  border-radius: 0.7rem;
+  background: var(--background-color);
+  color: var(--text-color);
+  font: inherit;
+  padding: 0.75rem 0.9rem;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+#guestbook-widget textarea {
+  display: block;
+  min-height: 7rem;
+  resize: vertical;
+}
+
+#guestbook-widget input::placeholder,
+#guestbook-widget textarea::placeholder {
+  color: var(--secondary-text-color);
+  opacity: 0.85;
+}
+
+#guestbook-widget input:focus-visible,
+#guestbook-widget textarea:focus-visible {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-primary) 22%, transparent);
+}
+
+#guestbook-widget #gb-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  margin-top: 0.75rem;
+  padding: 0.6rem 1.1rem;
+  border: 0;
+  border-radius: 0.7rem;
+  background: var(--color-primary);
+  color: var(--background-color);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 150ms ease, transform 150ms ease;
+}
+
+#guestbook-widget #gb-submit:hover:not(:disabled) {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+#guestbook-widget #gb-submit:focus-visible {
+  outline: 3px solid var(--text-color);
+  outline-offset: 3px;
+}
+
+#guestbook-widget #gb-submit:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+#guestbook-widget .gb-list {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+#guestbook-widget .gb-empty {
+  margin: 0;
+  padding: 1rem;
+  border: 1px dashed var(--gb-border);
+  border-radius: 0.7rem;
+  background: color-mix(in srgb, var(--ctp-surface0) 45%, var(--ctp-base));
+  color: var(--secondary-text-color);
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+#guestbook-widget .gb-item {
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--gb-border);
+  border-radius: 0.8rem;
+  background: var(--background-color);
+}
+
+#guestbook-widget .gb-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem;
+  margin-bottom: 0.5rem;
+  color: var(--secondary-text-color);
+  font-size: 0.875rem;
+}
+
+#guestbook-widget .gb-meta strong,
+#guestbook-widget .gb-meta a {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+#guestbook-widget .gb-content {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  line-height: 1.75;
+}
+
+#guestbook-widget .gb-reply-btn {
+  margin-left: auto;
+  padding: 0.25rem 0.55rem;
+  border: 1px solid var(--gb-border);
+  border-radius: 999px;
+  background: var(--ctp-surface0);
+  color: var(--secondary-text-color);
+  font: inherit;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease,
+    transform 150ms ease;
+}
+
+#guestbook-widget .gb-reply-btn:hover {
+  border-color: var(--color-primary);
+  background: color-mix(in srgb, var(--color-primary) 12%, var(--ctp-surface0));
+  color: var(--color-primary);
+  transform: translateY(-1px);
+}
+
+#guestbook-widget .gb-reply-btn:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+#guestbook-widget .gb-replies {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0.9rem 0 0 0.65rem;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--ctp-surface2);
+}
+
+#guestbook-widget .gb-replies .gb-item {
+  padding: 0.75rem 0.85rem;
+  border-color: color-mix(in srgb, var(--color-primary) 18%, var(--gb-border));
+  background: var(--ctp-mantle);
+}
+
+#guestbook-widget .gb-replies .gb-meta {
+  margin-bottom: 0.35rem;
+  font-size: 0.82rem;
+}
+
+#guestbook-widget #gb-reply-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--color-primary) 35%, var(--gb-border));
+  border-radius: 0.7rem;
+  background: color-mix(in srgb, var(--color-primary) 10%, var(--ctp-mantle));
+  color: var(--color-primary);
+  font-size: 0.875rem;
+}
+
+#guestbook-widget #gb-reply-banner[hidden] {
+  display: none;
+}
+
+#guestbook-widget #gb-cancel-reply {
+  flex: none;
+  margin-left: 0;
+  border-color: color-mix(in srgb, var(--color-primary) 35%, var(--gb-border));
+  background: var(--ctp-base);
+}
+
+/* Giscus is rendered in a cross-origin iframe, so its internal UI is themed
+   through data-theme in comments.html; these rules style its page-level frame. */
+.giscus,
+.giscus-frame {
+  width: 100%;
+  max-width: 100%;
+}
+
+.giscus {
+  margin-top: 3rem;
+}
+
+@media (max-width: 560px) {
+  #guestbook-widget .gb-row {
+    flex-direction: column;
+  }
+
+  #guestbook-widget #gb-submit {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #guestbook-widget *,
+  .giscus {
+    scroll-behavior: auto;
+    transition-duration: 0.01ms;
+  }
+}

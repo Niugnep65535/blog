@@ -23,8 +23,10 @@
       <button type="button" id="gb-cancel-reply" class="gb-reply-btn">取消回覆</button>
     </div>
 
-    <textarea id="gb-content" rows="3" placeholder="寫下你的留言..." maxlength="500"></textarea>
+    <textarea id="gb-content" rows="3" placeholder="寫下你的留言...（支援 Markdown，圖片需外部圖床，如 Meee）" maxlength="500"></textarea>
     <button id="gb-submit">送出留言</button>
+    <br>
+    <span style="font-size: 0.8rem; color: var(--ctp-secondary-text)">修改留言需寄信給 Niugnep，且需要確定留言時的 Email 與傳送的 Email 相同。不填寫 Email 將無法更改。</span>
 
     <div class="gb-list" id="gb-list">載入中...</div>
   </div>
@@ -211,6 +213,7 @@
         alert('請填寫暱稱與留言內容');
         return;
       }
+      if (!email && !confirm('如果填寫 Email，未來若需要更改才能確認身份。確定不填寫 Email 嗎？')) return;
 
       submitBtn.disabled = true;
       submitBtn.textContent = '送出中...';

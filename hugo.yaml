@@ -98,3 +98,7 @@ outputs:
     - HTML
     - RSS
     - JSON
+
+services:
+  rss:
+    limit: -1

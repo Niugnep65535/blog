@@ -103,6 +103,7 @@
 }
 
 #guestbook-widget .gb-item {
+  min-width: 0;
   padding: 1rem 1.1rem;
   border: 1px solid var(--gb-border);
   border-radius: 0.8rem;
@@ -126,8 +127,10 @@
 }
 
 #guestbook-widget .gb-content {
+  min-width: 0;
+  max-width: 100%;
   overflow-wrap: anywhere;
-  white-space: pre-wrap;
+  white-space: normal;
   line-height: 1.5;
   letter-spacing: normal;
 }
@@ -137,7 +140,37 @@
 }
 
 #guestbook-widget .gb-content p + p {
-  margin-top: 0.5em;
+  margin-top: 0.25em;
+}
+
+#guestbook-widget .gb-content ul,
+#guestbook-widget .gb-content ol {
+  margin: 0.15em 0;
+  padding-left: 1.25em;
+}
+
+#guestbook-widget .gb-content li + li {
+  margin-top: 0.15em;
+}
+
+#guestbook-widget .gb-content li > p {
+  margin: 0;
+}
+
+#guestbook-widget .gb-content pre {
+  max-width: 100%;
+  margin: 0.25em 0;
+  overflow-x: auto;
+  white-space: pre;
+  padding: 0.6rem;
+}
+
+#guestbook-widget .gb-content code {
+  padding: 0.05em 0.2em;
+}
+
+#guestbook-widget .gb-content pre code {
+  padding: 0;
 }
 
 #guestbook-widget .gb-reply-btn {

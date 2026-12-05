@@ -1,0 +1,23 @@
+<div class="seamless-marquee">
+  <div class="marquee-track" data-speed="{{ .Site.Params.marqueeSpeed | default 80 }}">
+    {{- /* 用 range 迴圈自動產生兩組相同的內容，達成無縫銜接 */ -}}
+    {{- range $i := slice 1 2 -}}
+    <div class="marquee-content" {{ if eq $i 2 }}aria-hidden="true"{{ end }}>
+      {{- range $.Site.Params.marqueeItems -}}
+        {{ . | markdownify }}<i style="margin: 0 1rem; font-style: normal;">✧</i>
+      {{- end -}}
+    </div>
+    {{- end -}}
+  </div>
+</div>
+
+<script>
+  window.addEventListener('load', () => {
+    const track = document.querySelector('.marquee-track');
+    const content = track?.querySelector('.marquee-content');
+    if (track && content) {
+      const speed = Number(track.dataset.speed) || 80;
+      track.style.setProperty('--duration', `${content.offsetWidth / speed}s`);
+    }
+  });
+</script>

@@ -17,7 +17,6 @@
 
 #guestbook-widget .gb-row {
   display: flex;
-  gap: 0.75rem;
   margin-bottom: 0.75rem;
 }
 
@@ -129,7 +128,16 @@
 #guestbook-widget .gb-content {
   overflow-wrap: anywhere;
   white-space: pre-wrap;
-  line-height: 1.75;
+  line-height: 1.5;
+  letter-spacing: normal;
+}
+
+#guestbook-widget .gb-content p {
+  margin: 0;
+}
+
+#guestbook-widget .gb-content p + p {
+  margin-top: 0.5em;
 }
 
 #guestbook-widget .gb-reply-btn {

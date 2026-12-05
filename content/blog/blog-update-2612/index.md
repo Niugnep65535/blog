@@ -82,7 +82,7 @@ date: 2026-12-05
 * 全新主題 - [Catppuccin](https://catppuccin.com/)、[Hextra](https://imfing.github.io/hextra/)（動力來源，TailwindCSS 的主題改不動啊）
 * 文章串 - [Wiwi.Blog](https://wiwi.blog)
 * 烘培雞 - [SamHacker](https://samhacker.xyz)
-* 留言區 - [ArtalkJS](https://artalk.js.org/)、[Leaf](http://blog.新葉喵.com/)
+* 留言區 - [ArtalkJS](https://artalk.js.org/)、[Leaf](https://blog.新葉喵.com/)
 * 歷年文章 - [Wiwi.Blog](https://wiwi.blog)
 * 跑馬燈 - [小透明龍女](https://blog.nudoragon.com/)
 * 誰來我家 - [小透明龍女](https://blog.nudoragon.com/)、[JN](https://blog.giveanornot.com)、[Wiwi.Love](https://wiwi.love)、[Tommy](https://calke.bearblog.dev)

@@ -86,5 +86,6 @@ date: 2026-12-05
 * 歷年文章 - [Wiwi.Blog](https://wiwi.blog)
 * 跑馬燈 - [小透明龍女](https://blog.nudoragon.com/)
 * 誰來我家 - [小透明龍女](https://blog.nudoragon.com/)、[JN](https://blog.giveanornot.com)、[Wiwi.Love](https://wiwi.love)、[Tommy](https://calke.bearblog.dev)
+* 勞力 - [Gemini](https://gemini.google.com)、[Codex / ChatGPT](https://chatgpt.com)、[GitHub Copilot](https://github.com/features/copilot)
 
 就這樣。

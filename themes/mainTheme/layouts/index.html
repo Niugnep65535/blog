@@ -5,7 +5,7 @@
   <div id="home-slogan">
     <noscript>
       <span class="noscript-tag float-down">
-        <i class="nf nf-fa-warning"></i> 你的瀏覽器未開啟 JavaScript，部分特效可能不可用（是個勇士）
+        <span class="inline-icon" style="--icon-url: url('/svg/warning.svg')" aria-hidden="true"></span> 你的瀏覽器未開啟 JavaScript，部分特效可能不可用（是個勇士）
       </span>
     </noscript>
     <h1 class="float-down">「人生路上難免迷茫，</h1>
@@ -27,7 +27,7 @@
 
 <div class="float-up" id="home-content-contianer">
   {{ range $home.socials }}
-    <a href="{{ .url }}"><i class="nf {{ .icon }}" title="{{ .name }}"></i></a>
+    <a href="{{ .url }}" aria-label="{{ .name }}"><span class="social-icon" style="--icon-url: url('/svg/{{ .icon }}')" title="{{ .name }}" aria-hidden="true"></span></a>
   {{ end }}
 </div>
 
@@ -49,7 +49,7 @@
   {{ partial "bento-open.html" (dict "span" 3 "title" "能力列表") }}
     <div id="home-skills" class="skills-grid">
       {{ range $home.skills }}
-        <i class="skill-item nf {{ .icon }}" title="{{ .name }}"></i>
+        <span class="skill-item" title="{{ .name }}"><span class="skill-icon" style="--icon-url: url('/svg/{{ .icon }}')" role="img" aria-label="{{ .name }}"></span></span>
       {{ end }}
     </div>
   {{ partial "bento-close.html "}}

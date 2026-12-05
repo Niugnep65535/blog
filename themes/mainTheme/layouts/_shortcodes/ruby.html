@@ -1,0 +1,4 @@
+{{/* 取得傳入的參數，沒傳就給預設值 */}}
+{{ $text := .Get "text" | default "" }}
+{{ $tip := .Get "tip" | default "" }}
+<ruby>{{ $text }}<rp>(</rp><rt>{{ $tip }}</rt><rp>)</rp></ruby>

@@ -20,7 +20,7 @@ build:
 </noscript>
 <!-- 2. 留言板主體區塊 -->
 <div id="guestbook-widget" data-slug="">
-  <h3>留言本 <a onclick="toggle_giscus();" style="font-size: 1rem; cursor: pointer;">切換 Giscus</a></h3>
+  <h3>留言本</h3>
   <div id="comments-main">
     <div class="gb-row">
       <input id="gb-nickname" placeholder="暱稱 *" maxlength="30" />

@@ -1,5 +1,6 @@
 ---
 title: "誰來我家"
+date: 2026-12-05
 build:
   list: never
   render: always
@@ -19,7 +20,7 @@ build:
 </noscript>
 <!-- 2. 留言板主體區塊 -->
 <div id="guestbook-widget" data-slug="">
-  <h3>留言板 <a onclick="toggle_giscus();" style="font-size: 1rem; cursor: pointer;">切換 Giscus</a></h3>
+  <h3>留言本 <a onclick="toggle_giscus();" style="font-size: 1rem; cursor: pointer;">切換 Giscus</a></h3>
   <div id="comments-main">
     <div class="gb-row">
       <input id="gb-nickname" placeholder="暱稱 *" maxlength="30" />
@@ -31,19 +32,16 @@ build:
     <div class="gb-row">
       <input id="gb-auth" class="float-up" type="password" placeholder="板主 Token" hidden />
     </div>
-
     <!-- 回覆狀態提示條 -->
     <div id="gb-reply-banner" hidden>
       <span id="gb-reply-target"></span>
       <button type="button" id="gb-cancel-reply" class="gb-reply-btn">取消回覆</button>
     </div>
-
     <textarea id="gb-content" placeholder="寫下你的留言...（支援 Markdown，圖片需外部圖床，如 Meee）"
         style="min-height: 8rem; overflow-y: hidden; resize: none;"></textarea>
     <button id="gb-submit">送出留言</button>
     <br>
     <span style="font-size: 0.8rem; color: var(--ctp-secondary-text)">修改留言需寄信給 Niugnep，且需要確定留言時的 Email 與傳送的 Email 相同。不填寫 Email 將無法更改。</span>
-
     <div class="gb-list" id="gb-list">載入中...</div>
   </div>
 </div>

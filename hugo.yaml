@@ -49,6 +49,10 @@ menu:
     - name: "存檔點"
       url: /checkpoint
       weight: 7
+      
+    - name: "誰來我家"
+      url: /guestbook
+      weight: 8
 
 pagination:
   disableAliases: false
